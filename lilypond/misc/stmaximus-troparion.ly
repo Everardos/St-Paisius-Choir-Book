@@ -93,17 +93,28 @@ SopMusic    = \relative { %done
     
 }
 
-BassMusic   = \relative { %not started
+BassMusic   = \relative { 
     \override Score.BarNumber.break-visibility = ##(#f #t #t)
     \cadenzaOn
     f'4 f f2 f4 \hideNotes f f f f f \unHideNotes f f2 f f4 f g1 \cadenzaMeasure
     g2 g4 g g2 g g1. \cadenzaMeasure
-    g4 g2 g4 \hideNotes g g g \unHideNotes g g2.~ g1 f1 \cadenzaMeasure
+    g4 g2 g4 \hideNotes g g g \unHideNotes g g1.. f1 \cadenzaMeasure
     f4 f f f2 f4 \hideNotes f f f f \unHideNotes f f2 f2 f1 f2 g1 \cadenzaMeasure
     g1 g2 g4 g g1. g1 \cadenzaMeasure
     g4 \hideNotes g g g  \unHideNotes g g f1 f f1( g1) \cadenzaMeasure
 
+}
 
+Ison = \relative { 
+    \override Score.BarNumber.break-visibility = ##(#f #t #t)
+    \override NoteHead.style = #'harmonic
+    \cadenzaOn
+    f'1 \hideNotes  f4  f f f f f  f f2 f f4 f \unHideNotes g1 \cadenzaMeasure
+    g1 \hideNotes g2 g g1. \unHideNotes \cadenzaMeasure
+    g1 \hideNotes g4 g g  g g1.. \unHideNotes f1 \cadenzaMeasure
+    f1 \hideNotes f4 f4  f f f f  f f2 f2 f1 f2 \unHideNotes g1 \cadenzaMeasure
+    g1 \hideNotes g2 g4 g g1. g1 \unHideNotes \cadenzaMeasure
+    g1 \hideNotes  g4 g f1 f \unHideNotes f1 g1 \cadenzaMeasure
 
 }
 
@@ -124,7 +135,7 @@ VerseOne = \lyricmode {
     \with {midiInstrument = "choir aahs"} <<
         \clef "treble"
         \new Voice = "Sop"  { \voiceOne \keyTime \SopMusic}
-        \new Voice = "Bass" { \voiceTwo \BassMusic }
+        \new Voice = "Bass" { \voiceTwo \Ison }
         \new Lyrics \lyricsto "Sop" { \VerseOne }
     >>
         
