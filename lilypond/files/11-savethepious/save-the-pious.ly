@@ -26,10 +26,21 @@ SopMusic    = \relative {
     g'4 g2 g4 a bes2 a \cadenzaMeasure \section
 }
 
+AltoMusic    = \relative { 
+    \cadenzaOn
+    g'4 g2 g4 f f2 f \cadenzaMeasure \section
+}
+
+TenorMusic   = \relative {
+    \cadenzaOn
+    g4 g2 g4 c d2 c \cadenzaMeasure \section
+}
+
 BassMusic   = \relative {
     \cadenzaOn
-    g'4 g2 g4 f bes2 f \cadenzaMeasure \section
+    g4 g2 g4 f <<bes2 bes,2>> f' \cadenzaMeasure \section
 }
+
 
 
 
@@ -40,11 +51,22 @@ VerseOne = \lyricmode {
 
 
 \score {
-    \new Staff \with {midiInstrument = "choir aahs"} <<
-        \clef "treble"
-        \new Voice = "Sop"  { \voiceOne \keyTime \SopMusic}
-        \new Voice = "Bass" { \voiceTwo \BassMusic }
-        \new Lyrics \lyricsto "Sop" { \VerseOne }
+    \new StaffGroup <<
+        \new Staff 
+        %\with {midiInstrument = "choir aahs"} 
+        <<
+            \clef "treble"
+            \new Voice = "Sop"  { \voiceOne \keyTime \SopMusic}
+            \new Voice = "Alto" { \voiceTwo \AltoMusic }
+            \new Lyrics \lyricsto "Sop" { \VerseOne }
+        >>
+        \new Staff 
+        %\with {midiInstrument = "choir aahs"}
+        <<
+            \clef "bass"
+            \new Voice = "Tenor" { \voiceOne \keyTime \TenorMusic}
+            \new Voice = "Bass" { \voiceTwo \BassMusic} 
+        >>
     >>
 
     \layout {

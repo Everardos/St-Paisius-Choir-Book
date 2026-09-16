@@ -56,14 +56,22 @@ VerseOne = \lyricmode {
 
 
 \score {
-    \header {
-        piece = \markup {\large \italic "1. St. Tikhon's Melody"}
-    }
-    \new Staff \with {midiInstrument = "choir aahs"} <<
-        \clef "treble"
-        \new Voice = "Sop"  { \voiceOne \keyTime \SopMusic}
-        \new Voice = "Bass" { \voiceTwo \BassMusic }
-        \new Lyrics \lyricsto "Sop" { \VerseOne }
+    \new ChoirStaff <<
+        \new Staff
+        %\with {midiInstrument = "choir aahs"} 
+        <<
+            \clef "treble"
+            \new Voice = "Sop"  { \voiceOne \keyTime \SopMusic}
+            \new Voice = "Alto" { \voiceTwo \AltoMusic }
+            \new Lyrics \lyricsto "Sop" { \VerseOne }
+        >>
+        \new Staff
+        %\with {midiInstrument = "choir aahs"} 
+        <<          
+            \clef "bass"
+            \new Voice = "Tenor" { \voiceOne \keyTime \TenorMusic}
+            \new Voice = "Bass" { \voiceTwo \BassMusic} 
+        >>
     >>
 
     \layout {

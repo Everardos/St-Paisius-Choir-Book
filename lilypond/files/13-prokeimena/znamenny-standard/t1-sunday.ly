@@ -13,16 +13,27 @@ cadenzaMeasure = {
 
 SopMusic    = \relative { 
     \cadenzaOn
-    g'4 \hideNotes g g g g \unHideNotes g a b b \cadenzaMeasure \bar "!"
-    b4 a( g a2) g4 b b a \break 
-    a8([ g] fis4 g fis e2) e d1 \cadenzaMeasure \fine
+    g'4 \hideNotes \repeat unfold 3 {g} \unHideNotes g g a b b \cadenzaMeasure
+    b4 a g a2 \allowBreak
+    g4( b) b( a) a8([ g] fis4 g fis e2) e d1 \cadenzaMeasure \fine
+}
+
+AltoMusic   = \relative {
+    \cadenzaOn
+    d'4 \hideNotes \repeat unfold 3 {d} \unHideNotes d e e g g \cadenzaMeasure
+    g4 e e e2 e4( fis) g( e) e( d2. b2) cis a1 \cadenzaMeasure
+}
+
+TenorMusic   = \relative {
+    \cadenzaOn
+    b4 \hideNotes \repeat unfold 3 {b} \unHideNotes b b c d d \cadenzaMeasure
+    d4 c b c2 b4( d) d( c) c8([ b] a4 b a g2) g fis1 \cadenzaMeasure
 }
 
 BassMusic   = \relative {
     \cadenzaOn
-    e'4 \hideNotes e e e e \unHideNotes e d g g \cadenzaMeasure \bar "!"
-    g4 d1 e4 e e d
-    a'4( d, g d e2) a, d1 \cadenzaMeasure \fine
+    g4 \hideNotes \repeat unfold 3 {g} \unHideNotes g e c g' g \cadenzaMeasure
+    g4 a e a2 e4( d) g( a) a( d, g d e2) a,2 d1 \cadenzaMeasure \fine
 }
 
 
@@ -35,12 +46,22 @@ VerseOne = \lyricmode {
 
 
 \score {
-    \new Staff \with {midiInstrument = "choir aahs"} 
-    <<
-        \clef "treble"
-        \new Voice = "Sop"  { \voiceOne \keyTime \SopMusic}
-        \new Voice = "Bass" { \voiceTwo \BassMusic }
-        \new Lyrics \lyricsto "Sop" { \VerseOne }
+    \new ChoirStaff <<
+        \new Staff
+        %\with {midiInstrument = "choir aahs"} 
+        <<
+            \clef "treble"
+            \new Voice = "Sop"  { \voiceOne \keyTime \SopMusic}
+            \new Voice = "Alto" { \voiceTwo \AltoMusic }
+            \new Lyrics \lyricsto "Sop" { \VerseOne }
+        >>
+        \new Staff
+        %\with {midiInstrument = "choir aahs"} 
+        <<          
+            \clef "bass"
+            \new Voice = "Tenor" { \voiceOne \keyTime \TenorMusic}
+            \new Voice = "Bass" { \voiceTwo \BassMusic} 
+        >>
     >>
 
     \layout {

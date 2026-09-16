@@ -18,7 +18,7 @@ SopMusic    = \relative {
 
 AltoMusic   = \relative { 
     \cadenzaOn
-    d'2         d4( e) g2( fis) g1 \cadenzaMeasure \section
+    d'2         d2 g2( fis) d1 \cadenzaMeasure \section
 
 }
 
