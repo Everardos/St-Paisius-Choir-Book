@@ -29,7 +29,7 @@ AltoMusic   = \relative {
 
 TenorMusic   = \relative {
     \cadenzaOn
-    \c'2 c1 \cadenzaMeasure \fine
+    c'2 c1 \cadenzaMeasure \fine
 }
 
 BassMusic   = \relative {
