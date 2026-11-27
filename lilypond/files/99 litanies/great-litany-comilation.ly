@@ -75,6 +75,4 @@ titleFont = \markup {\fill-line {
 
 \include "st tikhons melody/great-litany-complete.ly"
 \markup \vspace #2
-\include "kievan/litany-kievan-great-complete.ly"
-\markup \vspace #2
-\include "romanian/great-litany-complete.ly"
+\include "romanian-4part/great-litany-complete.ly"

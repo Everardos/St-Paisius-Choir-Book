@@ -216,8 +216,8 @@ VerseOne = \lyricmode {
 \markup {
     \column {
     \left-align {
-        "1. The Lord is nigh unto all that call upon Him, to all that call upon Him in truth."
-        "2. He will fulfill the desire of them that fear Him; He also will hear their cry and will save them."
+        "1. The Lord is nigh unto all that call upon Him, unto all that call upon Him in truth."
+        "2. He will fulfill the desire of them that fear Him; He also will hear their cry and save them."
         "3. The Lord preserveth all that love Him, but all the wicked will He destroy."
         "4. My mouth shall speak the praise of the Lord, and let all flesh bless His holy name, for ever, yea, for ever and ever."
         "5. Glory to the Father, and to the Son, and to the Holy Spirit, both now and ever, and unto the ages of ages. Amen."
