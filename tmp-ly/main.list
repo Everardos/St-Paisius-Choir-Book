@@ -1,32 +1,21 @@
-90705a421711eff166e2e86dc743d57e	./lilypond/files/99 litanies/romanian/litany-amen.ly	
-a442b131cab34cda33a7b6fdddbd1c9b	./lilypond/files/99 litanies/romanian/litany-lhm-01.ly	
-dbc84cf58df471172a746f5ef47b084d	./lilypond/files/99 litanies/romanian/litany-lhm-02.ly	
-d424c4cc1025d2ccea110db66e3505bf	./lilypond/files/99 litanies/romanian/litany-lhm-03.ly	
-c4bb9b370d56e2fdec30a1015589bd6f	./lilypond/files/99 litanies/romanian/litany-lhm-04.ly	
-97b637253491c62beb240adf15cb0a9c	./lilypond/files/99 litanies/romanian/litany-lhm-05.ly	
-a442b131cab34cda33a7b6fdddbd1c9b	./lilypond/files/99 litanies/romanian/litany-lhm-01.ly	
-dbc84cf58df471172a746f5ef47b084d	./lilypond/files/99 litanies/romanian/litany-lhm-02.ly	
-d424c4cc1025d2ccea110db66e3505bf	./lilypond/files/99 litanies/romanian/litany-lhm-03.ly	
-c4bb9b370d56e2fdec30a1015589bd6f	./lilypond/files/99 litanies/romanian/litany-lhm-04.ly	
-97b637253491c62beb240adf15cb0a9c	./lilypond/files/99 litanies/romanian/litany-lhm-05.ly	
-a442b131cab34cda33a7b6fdddbd1c9b	./lilypond/files/99 litanies/romanian/litany-lhm-01.ly	
-dbc84cf58df471172a746f5ef47b084d	./lilypond/files/99 litanies/romanian/litany-lhm-02.ly	
-d424c4cc1025d2ccea110db66e3505bf	./lilypond/files/99 litanies/romanian/litany-lhm-03.ly	
-0241fc854f8f979ff1681516a99eeac3	./lilypond/files/99 litanies/romanian/litany-tothee.ly	
-197ea346dac0732a216d1079e2f9af6d	./lilypond/files/99 litanies/romanian/litany-amenfinal.ly	
+edd14e14779747ca99d9e221976ae74a	./lilypond/files/99 litanies/obikhod/litany-obikhod-amen.ly	
 a43deba47466757e6a12c6cd3c7ea908	./lilypond/files/99 litanies/obikhod/litany-obikhod-part1.ly	
 d6f337a887ab6ebf8048dbbde8d18207	./lilypond/files/99 litanies/obikhod/litany-obikhod-part2.ly	
 540410ffd8fe518e528412457561d2f7	./lilypond/files/99 litanies/obikhod/litany-obikhod-tothee.ly	
 edd14e14779747ca99d9e221976ae74a	./lilypond/files/99 litanies/obikhod/litany-obikhod-amen.ly	
-20405f33bcc508e1543a4fbfb6b023dd	./lilypond/files/99 litanies/little znamenny tone 6/litany-lsr-znam-t6-part1.ly	
-edec1be466f7a2eb1a261a53dfcff6c8	./lilypond/files/99 litanies/little znamenny tone 6/litany-lsr-znam-t6-part2.ly	
-3d73859e58dd63b448c7d157b7988716	./lilypond/files/99 litanies/little znamenny tone 6/litany-lsr-znam-t6-tothee.ly	
-020ee23fa348f4c9112651a01941d70f	./lilypond/files/99 litanies/little znamenny tone 6/litany-lsr-znam-t6-amen.ly	
-e4dfd8f250e177f52c8e101f75684513	./lilypond/files/11-savethepious/save-the-pious.ly	
-64929fc4f8efc3e8448899293f73f32a	./lilypond/files/11-savethepious/and-hear-us.ly	
+a43deba47466757e6a12c6cd3c7ea908	./lilypond/files/99 litanies/obikhod/litany-obikhod-part1.ly	
+d6f337a887ab6ebf8048dbbde8d18207	./lilypond/files/99 litanies/obikhod/litany-obikhod-part2.ly	
+540410ffd8fe518e528412457561d2f7	./lilypond/files/99 litanies/obikhod/litany-obikhod-tothee.ly	
+edd14e14779747ca99d9e221976ae74a	./lilypond/files/99 litanies/obikhod/litany-obikhod-amen.ly	
+e385b94c52f9103cbda715162d9c4514	./lilypond/files/99 litanies/little znamenny tone 6/litany-lsr-znam-t6-part1.ly	
+6fc291b667793c3042a5f1fe14d84a01	./lilypond/files/99 litanies/little znamenny tone 6/litany-lsr-znam-t6-part2.ly	
+1618320ad81aec3f65a6652a428ecb0f	./lilypond/files/99 litanies/little znamenny tone 6/litany-lsr-znam-t6-tothee.ly	
+4e418d40a71c8b3adbf56413463dacbd	./lilypond/files/99 litanies/little znamenny tone 6/litany-lsr-znam-t6-amen.ly	
+d5735d398e641c430aefc7cea49d7843	./lilypond/files/11-savethepious/save-the-pious.ly	
+1c5797f2bcc8cbef3e935f90b50333b7	./lilypond/files/11-savethepious/and-hear-us.ly	
 d29a463e56cbc2adf26009d0da4a7ddd	./lilypond/files/15-atthegospel/and-to-thy-spirit.ly	
 68ca40c1ffb63f0d4cd418d9c5dfb3c0	./lilypond/files/15-atthegospel/glory-to-thee-english.ly	
-1be593f593d4147ee547771fecffb3cb	./lilypond/files/15-atthegospel/glory-to-thee-slavonic.ly	
+335c8d8b29a15a89b81080db1fc5ce87	./lilypond/files/15-atthegospel/glory-to-thee-slavonic.ly	
 651f1e457c86f42b784a944acfbfd3f0	./lilypond/files/99 litanies/kedrov-augmented/kedrov-lhm-1.ly	
 87f67ad8040f6e8c45360c868c174fe7	./lilypond/files/99 litanies/kedrov-augmented/kedrov-lhm-2.ly	
 0d5d66886c2b1cfe8c254e74df74f6f6	./lilypond/files/99 litanies/kedrov-augmented/kedrov-lhm-3.ly	
@@ -44,7 +33,7 @@ e8b66e1fa797cdb7a5eba59ada581f41	./lilypond/files/99 litanies/obikhod/litany-obi
 edd14e14779747ca99d9e221976ae74a	./lilypond/files/99 litanies/obikhod/litany-obikhod-amen.ly	
 d29a463e56cbc2adf26009d0da4a7ddd	./lilypond/files/15-atthegospel/and-to-thy-spirit.ly	
 b4e6fb2c1ba81944664f1e3b621f5b7b	./lilypond/files/21-fathersonandholyspirit/father-son-and-holy-spirit.ly	
-e5b4642e3e0ec5c3f6ee3a90ed52f7b3	./lilypond/files/25-andeachandeveryone/and-each-and-every-one.ly	
+69cac305534e1a0aa8adda0a2897194f	./lilypond/files/25-andeachandeveryone/and-each-and-every-one.ly	
 edd14e14779747ca99d9e221976ae74a	./lilypond/files/99 litanies/obikhod/litany-obikhod-amen.ly	
 aa0499ed96b5b36cc44f6f57310578aa	./lilypond/files/99 litanies/obikhod/litany-obikhod-andwith.ly	
 a43deba47466757e6a12c6cd3c7ea908	./lilypond/files/99 litanies/obikhod/litany-obikhod-part1.ly	
@@ -54,15 +43,15 @@ e8b66e1fa797cdb7a5eba59ada581f41	./lilypond/files/99 litanies/obikhod/litany-obi
 edd14e14779747ca99d9e221976ae74a	./lilypond/files/99 litanies/obikhod/litany-obikhod-amen.ly	
 2086a6ee73ffd3a6fe32b62d81836a98	./lilypond/files/99 litanies/obikhod/litany-obikhod-andto.ly	
 540410ffd8fe518e528412457561d2f7	./lilypond/files/99 litanies/obikhod/litany-obikhod-tothee.ly	
-9f55a81a0500315af2a2f7d9c122c618	./lilypond/files/28-afterourfather/double-amen.ly	
-97c4aaf72077a7a51ee8ef0e5001df63	./lilypond/files/28-afterourfather/one-is-holy.ly	
-124f60390bec2984a63b0f38d2b14e6d	./lilypond/files/30-blessedishe/blessed-is-he.ly	
+2014f95c8aeb1a91508cc5d7ca0c597c	./lilypond/files/28-afterourfather/double-amen.ly	
+83de68d5b663be7d4db34ff17084cdfd	./lilypond/files/28-afterourfather/one-is-holy.ly	
+0b457c4d5c9a16e956a953058d4790b6	./lilypond/files/30-blessedishe/blessed-is-he.ly	
 a43deba47466757e6a12c6cd3c7ea908	./lilypond/files/99 litanies/obikhod/litany-obikhod-part1.ly	
 d6f337a887ab6ebf8048dbbde8d18207	./lilypond/files/99 litanies/obikhod/litany-obikhod-part2.ly	
 540410ffd8fe518e528412457561d2f7	./lilypond/files/99 litanies/obikhod/litany-obikhod-tothee.ly	
 edd14e14779747ca99d9e221976ae74a	./lilypond/files/99 litanies/obikhod/litany-obikhod-amen.ly	
 4c6e2d78d7a43c6f0a5cfd13d4a2573b	./lilypond/files/33-dismissal/in-the-name-of-the-lord.ly	
-cfe2518bef22b1763f402e247a2476c6	./lilypond/files/33-dismissal/blessed-be.ly	
+fb64c61f2f760e28fef6c9a2da21ed31	./lilypond/files/33-dismissal/blessed-be-znam.ly	
 edd14e14779747ca99d9e221976ae74a	./lilypond/files/99 litanies/obikhod/litany-obikhod-amen.ly	
-59676d5788103d5b754ac81f50788be2	./lilypond/files/33-dismissal/glory.ly	
+03b01d8f45fa29172380952d1a23a961	./lilypond/files/33-dismissal/glory-znam.ly	
 edd14e14779747ca99d9e221976ae74a	./lilypond/files/99 litanies/obikhod/litany-obikhod-amen.ly	

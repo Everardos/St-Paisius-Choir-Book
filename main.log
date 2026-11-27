@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2025.2.4)  28 FEB 2026 13:05
+This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2025.2.4)  26 NOV 2026 23:17
  system commands enabled.
 **main.tex
 (./main.tex
@@ -968,29 +968,29 @@ Package microtype Info: Loading generic protrusion settings for font family
 Module lyluatex Warning: Found something incompatible with `fragment`
 (lyluatex)               (or `relative`). Setting them to false.
 (lyluatex)               on input line 6
-Module lyluatex Info: Compiling score tmp-ly/90705a421711eff166e2e86dc743d57e wi
+Module lyluatex Info: Compiling score tmp-ly/edd14e14779747ca99d9e221976ae74a wi
 th LilyPond executable 'lilypond'. on input line 6
-Package epstopdf Info: Source file: <tmp-ly/90705a421711eff166e2e86dc743d57e-1.
+Package epstopdf Info: Source file: <tmp-ly/edd14e14779747ca99d9e221976ae74a-1.
 eps>
-(epstopdf)                    date: 2026-02-28 12:36:59
-(epstopdf)                    size: 1346295 bytes
-(epstopdf)             Output file: <tmp-ly/90705a421711eff166e2e86dc743d57e-1-
+(epstopdf)                    date: 2025-03-06 21:44:49
+(epstopdf)                    size: 1347916 bytes
+(epstopdf)             Output file: <tmp-ly/edd14e14779747ca99d9e221976ae74a-1-
 eps-converted-to.pdf>
-(epstopdf)                    date: 2026-02-28 12:37:00
-(epstopdf)                    size: 33091 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/90705a421711eff166e
-2e86dc743d57e-1-eps-converted-to.pdf tmp-ly/90705a421711eff166e2e86dc743d57e-1.
+(epstopdf)                    date: 2025-03-06 21:44:50
+(epstopdf)                    size: 33676 bytes
+(epstopdf)             Command: <repstopdf --outfile=tmp-ly/edd14e14779747ca99d
+9e221976ae74a-1-eps-converted-to.pdf tmp-ly/edd14e14779747ca99d9e221976ae74a-1.
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/90705a421711eff166e2e86dc743d57e-1-eps-converted-to.pdf, id=17, 113.423
-75pt x 48.18pt>
-File: tmp-ly/90705a421711eff166e2e86dc743d57e-1-eps-converted-to.pdf Graphic fi
+<tmp-ly/edd14e14779747ca99d9e221976ae74a-1-eps-converted-to.pdf, id=17, 153.573
+75pt x 101.37875pt>
+File: tmp-ly/edd14e14779747ca99d9e221976ae74a-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
-<use tmp-ly/90705a421711eff166e2e86dc743d57e-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/90705a421711eff166e2e86dc743d57e-1-eps-converte
+<use tmp-ly/edd14e14779747ca99d9e221976ae74a-1-eps-converted-to.pdf>
+Package luatex.def Info: tmp-ly/edd14e14779747ca99d9e221976ae74a-1-eps-converte
 d-to.pdf  used on input line 2.
-(luatex.def)             Requested size: 113.42346pt x 48.17986pt.
+(luatex.def)             Requested size: 153.57336pt x 101.3785pt.
 <img/border1-L.png, id=18, 4056.15375pt x 239.89626pt>
 File: img/border1-L.png Graphic file (type png)
 <use img/border1-L.png>
@@ -1016,405 +1016,126 @@ File: img/border1-L.png Graphic file (type png)
 Package luatex.def Info: img/border1-L.png  used on input line 24.
 (luatex.def)             Requested size: 383.0pt x 22.65128pt.
 
-Overfull \hbox (18.0pt too wide) in paragraph at lines 24--26
-[][]
+Overfull \hbox (18.0pt too wide) in paragraph at lines 24--25
+[][] 
  []
 
+Module lyluatex Warning: Found something incompatible with `fragment`
+(lyluatex)               (or `relative`). Setting them to false.
+(lyluatex)               on input line 28
+Module lyluatex Info: Compiling score tmp-ly/a43deba47466757e6a12c6cd3c7ea908 wi
+th LilyPond executable 'lilypond'. on input line 28
+Package epstopdf Info: Source file: <tmp-ly/a43deba47466757e6a12c6cd3c7ea908-1.
+eps>
+(epstopdf)                    date: 2025-03-06 21:44:50
+(epstopdf)                    size: 1349557 bytes
+(epstopdf)             Output file: <tmp-ly/a43deba47466757e6a12c6cd3c7ea908-1-
+eps-converted-to.pdf>
+(epstopdf)                    date: 2025-03-06 21:44:51
+(epstopdf)                    size: 35150 bytes
+(epstopdf)             Command: <repstopdf --outfile=tmp-ly/a43deba47466757e6a1
+2c6cd3c7ea908-1-eps-converted-to.pdf tmp-ly/a43deba47466757e6a12c6cd3c7ea908-1.
+eps>
+(epstopdf)             \includegraphics on input line 2.
+Package epstopdf Info: Output file is already uptodate.
+<tmp-ly/a43deba47466757e6a12c6cd3c7ea908-1-eps-converted-to.pdf, id=19, 276.031
+25pt x 103.38625pt>
+File: tmp-ly/a43deba47466757e6a12c6cd3c7ea908-1-eps-converted-to.pdf Graphic fi
+le (type pdf)
+<use tmp-ly/a43deba47466757e6a12c6cd3c7ea908-1-eps-converted-to.pdf>
+Package luatex.def Info: tmp-ly/a43deba47466757e6a12c6cd3c7ea908-1-eps-converte
+d-to.pdf  used on input line 2.
+(luatex.def)             Requested size: 276.03056pt x 103.38599pt.
 
 
 [1
 
-<./tmp-ly/90705a421711eff166e2e86dc743d57e-1-eps-converted-to.pdf><./img/border1
--L.png>]
-Module lyluatex Warning: Found something incompatible with `fragment`
-(lyluatex)               (or `relative`). Setting them to false.
-(lyluatex)               on input line 28
-Module lyluatex Info: Compiling score tmp-ly/a442b131cab34cda33a7b6fdddbd1c9b wi
-th LilyPond executable 'lilypond'. on input line 28
-Package epstopdf Info: Source file: <tmp-ly/a442b131cab34cda33a7b6fdddbd1c9b-1.
-eps>
-(epstopdf)                    date: 2026-02-28 12:37:01
-(epstopdf)                    size: 1348614 bytes
-(epstopdf)             Output file: <tmp-ly/a442b131cab34cda33a7b6fdddbd1c9b-1-
-eps-converted-to.pdf>
-(epstopdf)                    date: 2026-02-28 12:37:02
-(epstopdf)                    size: 34889 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/a442b131cab34cda33a
-7b6fdddbd1c9b-1-eps-converted-to.pdf tmp-ly/a442b131cab34cda33a7b6fdddbd1c9b-1.
-eps>
-(epstopdf)             \includegraphics on input line 2.
-Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/a442b131cab34cda33a7b6fdddbd1c9b-1-eps-converted-to.pdf, id=35, 213.798
-75pt x 58.2175pt>
-File: tmp-ly/a442b131cab34cda33a7b6fdddbd1c9b-1-eps-converted-to.pdf Graphic fi
-le (type pdf)
-<use tmp-ly/a442b131cab34cda33a7b6fdddbd1c9b-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/a442b131cab34cda33a7b6fdddbd1c9b-1-eps-converte
-d-to.pdf  used on input line 2.
-(luatex.def)             Requested size: 213.79822pt x 58.21735pt.
+<./tmp-ly/edd14e14779747ca99d9e221976ae74a-1-eps-converted-to.pdf><./img/border1
+-L.png><./tmp-ly/a43deba47466757e6a12c6cd3c7ea908-1-eps-converted-to.pdf>]
 Module lyluatex Warning: Found something incompatible with `fragment`
 (lyluatex)               (or `relative`). Setting them to false.
 (lyluatex)               on input line 30
-Module lyluatex Info: Compiling score tmp-ly/dbc84cf58df471172a746f5ef47b084d wi
+Module lyluatex Info: Compiling score tmp-ly/d6f337a887ab6ebf8048dbbde8d18207 wi
 th LilyPond executable 'lilypond'. on input line 30
-Package epstopdf Info: Source file: <tmp-ly/dbc84cf58df471172a746f5ef47b084d-1.
+Package epstopdf Info: Source file: <tmp-ly/d6f337a887ab6ebf8048dbbde8d18207-1.
 eps>
-(epstopdf)                    date: 2026-02-28 12:37:02
-(epstopdf)                    size: 1348612 bytes
-(epstopdf)             Output file: <tmp-ly/dbc84cf58df471172a746f5ef47b084d-1-
+(epstopdf)                    date: 2025-03-06 21:44:52
+(epstopdf)                    size: 1349630 bytes
+(epstopdf)             Output file: <tmp-ly/d6f337a887ab6ebf8048dbbde8d18207-1-
 eps-converted-to.pdf>
-(epstopdf)                    date: 2026-02-28 12:37:03
-(epstopdf)                    size: 34969 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/dbc84cf58df471172a7
-46f5ef47b084d-1-eps-converted-to.pdf tmp-ly/dbc84cf58df471172a746f5ef47b084d-1.
+(epstopdf)                    date: 2025-03-06 21:44:53
+(epstopdf)                    size: 35176 bytes
+(epstopdf)             Command: <repstopdf --outfile=tmp-ly/d6f337a887ab6ebf804
+8dbbde8d18207-1-eps-converted-to.pdf tmp-ly/d6f337a887ab6ebf8048dbbde8d18207-1.
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/dbc84cf58df471172a746f5ef47b084d-1-eps-converted-to.pdf, id=36, 208.78p
-t x 58.2175pt>
-File: tmp-ly/dbc84cf58df471172a746f5ef47b084d-1-eps-converted-to.pdf Graphic fi
+<tmp-ly/d6f337a887ab6ebf8048dbbde8d18207-1-eps-converted-to.pdf, id=47, 276.031
+25pt x 105.39375pt>
+File: tmp-ly/d6f337a887ab6ebf8048dbbde8d18207-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
-<use tmp-ly/dbc84cf58df471172a746f5ef47b084d-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/dbc84cf58df471172a746f5ef47b084d-1-eps-converte
+<use tmp-ly/d6f337a887ab6ebf8048dbbde8d18207-1-eps-converted-to.pdf>
+Package luatex.def Info: tmp-ly/d6f337a887ab6ebf8048dbbde8d18207-1-eps-converte
 d-to.pdf  used on input line 2.
-(luatex.def)             Requested size: 208.77946pt x 58.21735pt.
-Module lyluatex Warning: Found something incompatible with `fragment`
-(lyluatex)               (or `relative`). Setting them to false.
-(lyluatex)               on input line 32
-Module lyluatex Info: Compiling score tmp-ly/d424c4cc1025d2ccea110db66e3505bf wi
-th LilyPond executable 'lilypond'. on input line 32
-Package epstopdf Info: Source file: <tmp-ly/d424c4cc1025d2ccea110db66e3505bf-1.
-eps>
-(epstopdf)                    date: 2026-02-28 12:37:03
-(epstopdf)                    size: 1348258 bytes
-(epstopdf)             Output file: <tmp-ly/d424c4cc1025d2ccea110db66e3505bf-1-
-eps-converted-to.pdf>
-(epstopdf)                    date: 2026-02-28 12:37:04
-(epstopdf)                    size: 34870 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/d424c4cc1025d2ccea1
-10db66e3505bf-1-eps-converted-to.pdf tmp-ly/d424c4cc1025d2ccea110db66e3505bf-1.
-eps>
-(epstopdf)             \includegraphics on input line 2.
-Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/d424c4cc1025d2ccea110db66e3505bf-1-eps-converted-to.pdf, id=37, 208.78p
-t x 58.2175pt>
-File: tmp-ly/d424c4cc1025d2ccea110db66e3505bf-1-eps-converted-to.pdf Graphic fi
-le (type pdf)
-<use tmp-ly/d424c4cc1025d2ccea110db66e3505bf-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/d424c4cc1025d2ccea110db66e3505bf-1-eps-converte
-d-to.pdf  used on input line 2.
-(luatex.def)             Requested size: 208.77946pt x 58.21735pt.
-Module lyluatex Warning: Found something incompatible with `fragment`
-(lyluatex)               (or `relative`). Setting them to false.
-(lyluatex)               on input line 34
-Module lyluatex Info: Compiling score tmp-ly/c4bb9b370d56e2fdec30a1015589bd6f wi
-th LilyPond executable 'lilypond'. on input line 34
-Package epstopdf Info: Source file: <tmp-ly/c4bb9b370d56e2fdec30a1015589bd6f-1.
-eps>
-(epstopdf)                    date: 2026-02-28 12:37:04
-(epstopdf)                    size: 1348761 bytes
-(epstopdf)             Output file: <tmp-ly/c4bb9b370d56e2fdec30a1015589bd6f-1-
-eps-converted-to.pdf>
-(epstopdf)                    date: 2026-02-28 12:37:05
-(epstopdf)                    size: 34981 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/c4bb9b370d56e2fdec3
-0a1015589bd6f-1-eps-converted-to.pdf tmp-ly/c4bb9b370d56e2fdec30a1015589bd6f-1.
-eps>
-(epstopdf)             \includegraphics on input line 2.
-Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/c4bb9b370d56e2fdec30a1015589bd6f-1-eps-converted-to.pdf, id=38, 226.847
-5pt x 60.225pt>
-File: tmp-ly/c4bb9b370d56e2fdec30a1015589bd6f-1-eps-converted-to.pdf Graphic fi
-le (type pdf)
-<use tmp-ly/c4bb9b370d56e2fdec30a1015589bd6f-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/c4bb9b370d56e2fdec30a1015589bd6f-1-eps-converte
-d-to.pdf  used on input line 2.
-(luatex.def)             Requested size: 226.84694pt x 60.22484pt.
-Module lyluatex Warning: Found something incompatible with `fragment`
-(lyluatex)               (or `relative`). Setting them to false.
-(lyluatex)               on input line 36
-Module lyluatex Info: Compiling score tmp-ly/97b637253491c62beb240adf15cb0a9c wi
-th LilyPond executable 'lilypond'. on input line 36
-Package epstopdf Info: Source file: <tmp-ly/97b637253491c62beb240adf15cb0a9c-1.
-eps>
-(epstopdf)                    date: 2026-02-28 12:37:06
-(epstopdf)                    size: 1349057 bytes
-(epstopdf)             Output file: <tmp-ly/97b637253491c62beb240adf15cb0a9c-1-
-eps-converted-to.pdf>
-(epstopdf)                    date: 2026-02-28 12:37:07
-(epstopdf)                    size: 34975 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/97b637253491c62beb2
-40adf15cb0a9c-1-eps-converted-to.pdf tmp-ly/97b637253491c62beb240adf15cb0a9c-1.
-eps>
-(epstopdf)             \includegraphics on input line 2.
-Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/97b637253491c62beb240adf15cb0a9c-1-eps-converted-to.pdf, id=39, 214.802
-5pt x 58.2175pt>
-File: tmp-ly/97b637253491c62beb240adf15cb0a9c-1-eps-converted-to.pdf Graphic fi
-le (type pdf)
-<use tmp-ly/97b637253491c62beb240adf15cb0a9c-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/97b637253491c62beb240adf15cb0a9c-1-eps-converte
-d-to.pdf  used on input line 2.
-(luatex.def)             Requested size: 214.80197pt x 58.21735pt.
+(luatex.def)             Requested size: 276.03056pt x 105.39348pt.
 
 
-[2<./tmp-ly/a442b131cab34cda33a7b6fdddbd1c9b-1-eps-converted-to.pdf><./tmp-ly/db
-c84cf58df471172a746f5ef47b084d-1-eps-converted-to.pdf><./tmp-ly/d424c4cc1025d2cc
-ea110db66e3505bf-1-eps-converted-to.pdf><./tmp-ly/c4bb9b370d56e2fdec30a1015589bd
-6f-1-eps-converted-to.pdf><./tmp-ly/97b637253491c62beb240adf15cb0a9c-1-eps-conve
-rted-to.pdf>]
-Module lyluatex Warning: Found something incompatible with `fragment`
-(lyluatex)               (or `relative`). Setting them to false.
-(lyluatex)               on input line 38
-Module lyluatex Info: Compiling score tmp-ly/a442b131cab34cda33a7b6fdddbd1c9b wi
-th LilyPond executable 'lilypond'. on input line 38
-Package epstopdf Info: Source file: <tmp-ly/a442b131cab34cda33a7b6fdddbd1c9b-1.
-eps>
-(epstopdf)                    date: 2026-02-28 12:37:01
-(epstopdf)                    size: 1348614 bytes
-(epstopdf)             Output file: <tmp-ly/a442b131cab34cda33a7b6fdddbd1c9b-1-
-eps-converted-to.pdf>
-(epstopdf)                    date: 2026-02-28 12:37:02
-(epstopdf)                    size: 34889 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/a442b131cab34cda33a
-7b6fdddbd1c9b-1-eps-converted-to.pdf tmp-ly/a442b131cab34cda33a7b6fdddbd1c9b-1.
-eps>
-(epstopdf)             \includegraphics on input line 2.
-Package epstopdf Info: Output file is already uptodate.
-File: tmp-ly/a442b131cab34cda33a7b6fdddbd1c9b-1-eps-converted-to.pdf Graphic fi
-le (type pdf)
-<use tmp-ly/a442b131cab34cda33a7b6fdddbd1c9b-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/a442b131cab34cda33a7b6fdddbd1c9b-1-eps-converte
-d-to.pdf  used on input line 2.
-(luatex.def)             Requested size: 213.79822pt x 58.21735pt.
-Module lyluatex Warning: Found something incompatible with `fragment`
-(lyluatex)               (or `relative`). Setting them to false.
-(lyluatex)               on input line 40
-Module lyluatex Info: Compiling score tmp-ly/dbc84cf58df471172a746f5ef47b084d wi
-th LilyPond executable 'lilypond'. on input line 40
-Package epstopdf Info: Source file: <tmp-ly/dbc84cf58df471172a746f5ef47b084d-1.
-eps>
-(epstopdf)                    date: 2026-02-28 12:37:02
-(epstopdf)                    size: 1348612 bytes
-(epstopdf)             Output file: <tmp-ly/dbc84cf58df471172a746f5ef47b084d-1-
-eps-converted-to.pdf>
-(epstopdf)                    date: 2026-02-28 12:37:03
-(epstopdf)                    size: 34969 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/dbc84cf58df471172a7
-46f5ef47b084d-1-eps-converted-to.pdf tmp-ly/dbc84cf58df471172a746f5ef47b084d-1.
-eps>
-(epstopdf)             \includegraphics on input line 2.
-Package epstopdf Info: Output file is already uptodate.
-File: tmp-ly/dbc84cf58df471172a746f5ef47b084d-1-eps-converted-to.pdf Graphic fi
-le (type pdf)
-<use tmp-ly/dbc84cf58df471172a746f5ef47b084d-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/dbc84cf58df471172a746f5ef47b084d-1-eps-converte
-d-to.pdf  used on input line 2.
-(luatex.def)             Requested size: 208.77946pt x 58.21735pt.
-Module lyluatex Warning: Found something incompatible with `fragment`
-(lyluatex)               (or `relative`). Setting them to false.
-(lyluatex)               on input line 42
-Module lyluatex Info: Compiling score tmp-ly/d424c4cc1025d2ccea110db66e3505bf wi
-th LilyPond executable 'lilypond'. on input line 42
-Package epstopdf Info: Source file: <tmp-ly/d424c4cc1025d2ccea110db66e3505bf-1.
-eps>
-(epstopdf)                    date: 2026-02-28 12:37:03
-(epstopdf)                    size: 1348258 bytes
-(epstopdf)             Output file: <tmp-ly/d424c4cc1025d2ccea110db66e3505bf-1-
-eps-converted-to.pdf>
-(epstopdf)                    date: 2026-02-28 12:37:04
-(epstopdf)                    size: 34870 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/d424c4cc1025d2ccea1
-10db66e3505bf-1-eps-converted-to.pdf tmp-ly/d424c4cc1025d2ccea110db66e3505bf-1.
-eps>
-(epstopdf)             \includegraphics on input line 2.
-Package epstopdf Info: Output file is already uptodate.
-File: tmp-ly/d424c4cc1025d2ccea110db66e3505bf-1-eps-converted-to.pdf Graphic fi
-le (type pdf)
-<use tmp-ly/d424c4cc1025d2ccea110db66e3505bf-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/d424c4cc1025d2ccea110db66e3505bf-1-eps-converte
-d-to.pdf  used on input line 2.
-(luatex.def)             Requested size: 208.77946pt x 58.21735pt.
-Module lyluatex Warning: Found something incompatible with `fragment`
-(lyluatex)               (or `relative`). Setting them to false.
-(lyluatex)               on input line 44
-Module lyluatex Info: Compiling score tmp-ly/c4bb9b370d56e2fdec30a1015589bd6f wi
-th LilyPond executable 'lilypond'. on input line 44
-Package epstopdf Info: Source file: <tmp-ly/c4bb9b370d56e2fdec30a1015589bd6f-1.
-eps>
-(epstopdf)                    date: 2026-02-28 12:37:04
-(epstopdf)                    size: 1348761 bytes
-(epstopdf)             Output file: <tmp-ly/c4bb9b370d56e2fdec30a1015589bd6f-1-
-eps-converted-to.pdf>
-(epstopdf)                    date: 2026-02-28 12:37:05
-(epstopdf)                    size: 34981 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/c4bb9b370d56e2fdec3
-0a1015589bd6f-1-eps-converted-to.pdf tmp-ly/c4bb9b370d56e2fdec30a1015589bd6f-1.
-eps>
-(epstopdf)             \includegraphics on input line 2.
-Package epstopdf Info: Output file is already uptodate.
-File: tmp-ly/c4bb9b370d56e2fdec30a1015589bd6f-1-eps-converted-to.pdf Graphic fi
-le (type pdf)
-<use tmp-ly/c4bb9b370d56e2fdec30a1015589bd6f-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/c4bb9b370d56e2fdec30a1015589bd6f-1-eps-converte
-d-to.pdf  used on input line 2.
-(luatex.def)             Requested size: 226.84694pt x 60.22484pt.
-Module lyluatex Warning: Found something incompatible with `fragment`
-(lyluatex)               (or `relative`). Setting them to false.
-(lyluatex)               on input line 46
-Module lyluatex Info: Compiling score tmp-ly/97b637253491c62beb240adf15cb0a9c wi
-th LilyPond executable 'lilypond'. on input line 46
-Package epstopdf Info: Source file: <tmp-ly/97b637253491c62beb240adf15cb0a9c-1.
-eps>
-(epstopdf)                    date: 2026-02-28 12:37:06
-(epstopdf)                    size: 1349057 bytes
-(epstopdf)             Output file: <tmp-ly/97b637253491c62beb240adf15cb0a9c-1-
-eps-converted-to.pdf>
-(epstopdf)                    date: 2026-02-28 12:37:07
-(epstopdf)                    size: 34975 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/97b637253491c62beb2
-40adf15cb0a9c-1-eps-converted-to.pdf tmp-ly/97b637253491c62beb240adf15cb0a9c-1.
-eps>
-(epstopdf)             \includegraphics on input line 2.
-Package epstopdf Info: Output file is already uptodate.
-File: tmp-ly/97b637253491c62beb240adf15cb0a9c-1-eps-converted-to.pdf Graphic fi
-le (type pdf)
-<use tmp-ly/97b637253491c62beb240adf15cb0a9c-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/97b637253491c62beb240adf15cb0a9c-1-eps-converte
-d-to.pdf  used on input line 2.
-(luatex.def)             Requested size: 214.80197pt x 58.21735pt.
-
-
-[3]
-Module lyluatex Warning: Found something incompatible with `fragment`
-(lyluatex)               (or `relative`). Setting them to false.
-(lyluatex)               on input line 48
-Module lyluatex Info: Compiling score tmp-ly/a442b131cab34cda33a7b6fdddbd1c9b wi
-th LilyPond executable 'lilypond'. on input line 48
-Package epstopdf Info: Source file: <tmp-ly/a442b131cab34cda33a7b6fdddbd1c9b-1.
-eps>
-(epstopdf)                    date: 2026-02-28 12:37:01
-(epstopdf)                    size: 1348614 bytes
-(epstopdf)             Output file: <tmp-ly/a442b131cab34cda33a7b6fdddbd1c9b-1-
-eps-converted-to.pdf>
-(epstopdf)                    date: 2026-02-28 12:37:02
-(epstopdf)                    size: 34889 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/a442b131cab34cda33a
-7b6fdddbd1c9b-1-eps-converted-to.pdf tmp-ly/a442b131cab34cda33a7b6fdddbd1c9b-1.
-eps>
-(epstopdf)             \includegraphics on input line 2.
-Package epstopdf Info: Output file is already uptodate.
-File: tmp-ly/a442b131cab34cda33a7b6fdddbd1c9b-1-eps-converted-to.pdf Graphic fi
-le (type pdf)
-<use tmp-ly/a442b131cab34cda33a7b6fdddbd1c9b-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/a442b131cab34cda33a7b6fdddbd1c9b-1-eps-converte
-d-to.pdf  used on input line 2.
-(luatex.def)             Requested size: 213.79822pt x 58.21735pt.
-Module lyluatex Warning: Found something incompatible with `fragment`
-(lyluatex)               (or `relative`). Setting them to false.
-(lyluatex)               on input line 50
-Module lyluatex Info: Compiling score tmp-ly/dbc84cf58df471172a746f5ef47b084d wi
-th LilyPond executable 'lilypond'. on input line 50
-Package epstopdf Info: Source file: <tmp-ly/dbc84cf58df471172a746f5ef47b084d-1.
-eps>
-(epstopdf)                    date: 2026-02-28 12:37:02
-(epstopdf)                    size: 1348612 bytes
-(epstopdf)             Output file: <tmp-ly/dbc84cf58df471172a746f5ef47b084d-1-
-eps-converted-to.pdf>
-(epstopdf)                    date: 2026-02-28 12:37:03
-(epstopdf)                    size: 34969 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/dbc84cf58df471172a7
-46f5ef47b084d-1-eps-converted-to.pdf tmp-ly/dbc84cf58df471172a746f5ef47b084d-1.
-eps>
-(epstopdf)             \includegraphics on input line 2.
-Package epstopdf Info: Output file is already uptodate.
-File: tmp-ly/dbc84cf58df471172a746f5ef47b084d-1-eps-converted-to.pdf Graphic fi
-le (type pdf)
-<use tmp-ly/dbc84cf58df471172a746f5ef47b084d-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/dbc84cf58df471172a746f5ef47b084d-1-eps-converte
-d-to.pdf  used on input line 2.
-(luatex.def)             Requested size: 208.77946pt x 58.21735pt.
-Module lyluatex Warning: Found something incompatible with `fragment`
-(lyluatex)               (or `relative`). Setting them to false.
-(lyluatex)               on input line 52
-Module lyluatex Info: Compiling score tmp-ly/d424c4cc1025d2ccea110db66e3505bf wi
-th LilyPond executable 'lilypond'. on input line 52
-Package epstopdf Info: Source file: <tmp-ly/d424c4cc1025d2ccea110db66e3505bf-1.
-eps>
-(epstopdf)                    date: 2026-02-28 12:37:03
-(epstopdf)                    size: 1348258 bytes
-(epstopdf)             Output file: <tmp-ly/d424c4cc1025d2ccea110db66e3505bf-1-
-eps-converted-to.pdf>
-(epstopdf)                    date: 2026-02-28 12:37:04
-(epstopdf)                    size: 34870 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/d424c4cc1025d2ccea1
-10db66e3505bf-1-eps-converted-to.pdf tmp-ly/d424c4cc1025d2ccea110db66e3505bf-1.
-eps>
-(epstopdf)             \includegraphics on input line 2.
-Package epstopdf Info: Output file is already uptodate.
-File: tmp-ly/d424c4cc1025d2ccea110db66e3505bf-1-eps-converted-to.pdf Graphic fi
-le (type pdf)
-<use tmp-ly/d424c4cc1025d2ccea110db66e3505bf-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/d424c4cc1025d2ccea110db66e3505bf-1-eps-converte
-d-to.pdf  used on input line 2.
-(luatex.def)             Requested size: 208.77946pt x 58.21735pt.
+[2<./tmp-ly/d6f337a887ab6ebf8048dbbde8d18207-1-eps-converted-to.pdf>]
 Module lyluatex Warning: Found something incompatible with `fragment`
 (lyluatex)               (or `relative`). Setting them to false.
 (lyluatex)               on input line 54
-Module lyluatex Info: Compiling score tmp-ly/0241fc854f8f979ff1681516a99eeac3 wi
+Module lyluatex Info: Compiling score tmp-ly/540410ffd8fe518e528412457561d2f7 wi
 th LilyPond executable 'lilypond'. on input line 54
-Package epstopdf Info: Source file: <tmp-ly/0241fc854f8f979ff1681516a99eeac3-1.
+Package epstopdf Info: Source file: <tmp-ly/540410ffd8fe518e528412457561d2f7-1.
 eps>
-(epstopdf)                    date: 2026-02-28 12:37:07
-(epstopdf)                    size: 1348065 bytes
-(epstopdf)             Output file: <tmp-ly/0241fc854f8f979ff1681516a99eeac3-1-
+(epstopdf)                    date: 2025-03-06 21:44:53
+(epstopdf)                    size: 1349561 bytes
+(epstopdf)             Output file: <tmp-ly/540410ffd8fe518e528412457561d2f7-1-
 eps-converted-to.pdf>
-(epstopdf)                    date: 2026-02-28 12:37:08
-(epstopdf)                    size: 34121 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/0241fc854f8f979ff16
-81516a99eeac3-1-eps-converted-to.pdf tmp-ly/0241fc854f8f979ff1681516a99eeac3-1.
+(epstopdf)                    date: 2025-03-06 21:44:54
+(epstopdf)                    size: 34594 bytes
+(epstopdf)             Command: <repstopdf --outfile=tmp-ly/540410ffd8fe518e528
+412457561d2f7-1-eps-converted-to.pdf tmp-ly/540410ffd8fe518e528412457561d2f7-1.
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/0241fc854f8f979ff1681516a99eeac3-1-eps-converted-to.pdf, id=101, 207.77
-625pt x 54.2025pt>
-File: tmp-ly/0241fc854f8f979ff1681516a99eeac3-1-eps-converted-to.pdf Graphic fi
+<tmp-ly/540410ffd8fe518e528412457561d2f7-1-eps-converted-to.pdf, id=62, 270.008
+74pt x 111.41624pt>
+File: tmp-ly/540410ffd8fe518e528412457561d2f7-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
-<use tmp-ly/0241fc854f8f979ff1681516a99eeac3-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/0241fc854f8f979ff1681516a99eeac3-1-eps-converte
+<use tmp-ly/540410ffd8fe518e528412457561d2f7-1-eps-converted-to.pdf>
+Package luatex.def Info: tmp-ly/540410ffd8fe518e528412457561d2f7-1-eps-converte
 d-to.pdf  used on input line 2.
-(luatex.def)             Requested size: 207.77573pt x 54.20236pt.
+(luatex.def)             Requested size: 270.00807pt x 111.41597pt.
 Module lyluatex Warning: Found something incompatible with `fragment`
 (lyluatex)               (or `relative`). Setting them to false.
 (lyluatex)               on input line 56
-Module lyluatex Info: Compiling score tmp-ly/197ea346dac0732a216d1079e2f9af6d wi
+Module lyluatex Info: Compiling score tmp-ly/edd14e14779747ca99d9e221976ae74a wi
 th LilyPond executable 'lilypond'. on input line 56
-Package epstopdf Info: Source file: <tmp-ly/197ea346dac0732a216d1079e2f9af6d-1.
+Package epstopdf Info: Source file: <tmp-ly/edd14e14779747ca99d9e221976ae74a-1.
 eps>
-(epstopdf)                    date: 2026-02-28 12:37:08
-(epstopdf)                    size: 1346295 bytes
-(epstopdf)             Output file: <tmp-ly/197ea346dac0732a216d1079e2f9af6d-1-
+(epstopdf)                    date: 2025-03-06 21:44:49
+(epstopdf)                    size: 1347916 bytes
+(epstopdf)             Output file: <tmp-ly/edd14e14779747ca99d9e221976ae74a-1-
 eps-converted-to.pdf>
-(epstopdf)                    date: 2026-02-28 12:37:09
-(epstopdf)                    size: 33097 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/197ea346dac0732a216
-d1079e2f9af6d-1-eps-converted-to.pdf tmp-ly/197ea346dac0732a216d1079e2f9af6d-1.
+(epstopdf)                    date: 2025-03-06 21:44:50
+(epstopdf)                    size: 33676 bytes
+(epstopdf)             Command: <repstopdf --outfile=tmp-ly/edd14e14779747ca99d
+9e221976ae74a-1-eps-converted-to.pdf tmp-ly/edd14e14779747ca99d9e221976ae74a-1.
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/197ea346dac0732a216d1079e2f9af6d-1-eps-converted-to.pdf, id=102, 115.43
-124pt x 48.18pt>
-File: tmp-ly/197ea346dac0732a216d1079e2f9af6d-1-eps-converted-to.pdf Graphic fi
+File: tmp-ly/edd14e14779747ca99d9e221976ae74a-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
-<use tmp-ly/197ea346dac0732a216d1079e2f9af6d-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/197ea346dac0732a216d1079e2f9af6d-1-eps-converte
+<use tmp-ly/edd14e14779747ca99d9e221976ae74a-1-eps-converted-to.pdf>
+Package luatex.def Info: tmp-ly/edd14e14779747ca99d9e221976ae74a-1-eps-converte
 d-to.pdf  used on input line 2.
-(luatex.def)             Requested size: 115.43095pt x 48.17986pt.
-)
+(luatex.def)             Requested size: 153.57336pt x 101.3785pt.
 
-[4<./tmp-ly/0241fc854f8f979ff1681516a99eeac3-1-eps-converted-to.pdf><./tmp-ly/19
-7ea346dac0732a216d1079e2f9af6d-1-eps-converted-to.pdf>]
-(./03-littlelitany1.tex
+
+[3<./tmp-ly/540410ffd8fe518e528412457561d2f7-1-eps-converted-to.pdf>])
+
+[4] (./03-littlelitany1.tex
 Underfull \hbox (badness 10000) in paragraph at lines 1--1
  |\TU/EBGaramond(0)/m/sc/17.28 󰆁󰅱󰆩󰌶󰆩󰆁󰅞 󰆁󰅱󰆩󰅆
 󰆈󰆽| 
@@ -1438,8 +1159,6 @@ eps-converted-to.pdf>
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/a43deba47466757e6a12c6cd3c7ea908-1-eps-converted-to.pdf, id=128, 276.03
-125pt x 103.38625pt>
 File: tmp-ly/a43deba47466757e6a12c6cd3c7ea908-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
 <use tmp-ly/a43deba47466757e6a12c6cd3c7ea908-1-eps-converted-to.pdf>
@@ -1464,8 +1183,6 @@ eps-converted-to.pdf>
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/d6f337a887ab6ebf8048dbbde8d18207-1-eps-converted-to.pdf, id=129, 276.03
-125pt x 105.39375pt>
 File: tmp-ly/d6f337a887ab6ebf8048dbbde8d18207-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
 <use tmp-ly/d6f337a887ab6ebf8048dbbde8d18207-1-eps-converted-to.pdf>
@@ -1490,8 +1207,6 @@ eps-converted-to.pdf>
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/540410ffd8fe518e528412457561d2f7-1-eps-converted-to.pdf, id=130, 270.00
-874pt x 111.41624pt>
 File: tmp-ly/540410ffd8fe518e528412457561d2f7-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
 <use tmp-ly/540410ffd8fe518e528412457561d2f7-1-eps-converted-to.pdf>
@@ -1500,9 +1215,7 @@ d-to.pdf  used on input line 2.
 (luatex.def)             Requested size: 270.00807pt x 111.41597pt.
 
 
-[5<./tmp-ly/a43deba47466757e6a12c6cd3c7ea908-1-eps-converted-to.pdf><./tmp-ly/d6
-f337a887ab6ebf8048dbbde8d18207-1-eps-converted-to.pdf><./tmp-ly/540410ffd8fe518e
-528412457561d2f7-1-eps-converted-to.pdf>]
+[5]
 Module lyluatex Warning: Found something incompatible with `fragment`
 (lyluatex)               (or `relative`). Setting them to false.
 (lyluatex)               on input line 11
@@ -1521,8 +1234,6 @@ eps-converted-to.pdf>
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/edd14e14779747ca99d9e221976ae74a-1-eps-converted-to.pdf, id=168, 153.57
-375pt x 101.37875pt>
 File: tmp-ly/edd14e14779747ca99d9e221976ae74a-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
 <use tmp-ly/edd14e14779747ca99d9e221976ae74a-1-eps-converted-to.pdf>
@@ -1531,8 +1242,7 @@ d-to.pdf  used on input line 2.
 (luatex.def)             Requested size: 153.57336pt x 101.3785pt.
 )
 
-[6<./tmp-ly/edd14e14779747ca99d9e221976ae74a-1-eps-converted-to.pdf>]
-(./05-littlelitany2.tex
+[6] (./05-littlelitany2.tex
 Underfull \hbox (badness 10000) in paragraph at lines 1--1
  |\TU/EBGaramond(0)/m/sc/17.28 󰆁󰅱󰆩󰌶󰆩󰆁󰅞 󰆁󰅱󰆩󰅆
 󰆈󰆽| 
@@ -1541,118 +1251,118 @@ Underfull \hbox (badness 10000) in paragraph at lines 1--1
 Module lyluatex Warning: Found something incompatible with `fragment`
 (lyluatex)               (or `relative`). Setting them to false.
 (lyluatex)               on input line 5
-Module lyluatex Info: Compiling score tmp-ly/20405f33bcc508e1543a4fbfb6b023dd wi
+Module lyluatex Info: Compiling score tmp-ly/e385b94c52f9103cbda715162d9c4514 wi
 th LilyPond executable 'lilypond'. on input line 5
-Package epstopdf Info: Source file: <tmp-ly/20405f33bcc508e1543a4fbfb6b023dd-1.
+Package epstopdf Info: Source file: <tmp-ly/e385b94c52f9103cbda715162d9c4514-1.
 eps>
-(epstopdf)                    date: 2026-02-28 12:37:10
-(epstopdf)                    size: 3127907 bytes
-(epstopdf)             Output file: <tmp-ly/20405f33bcc508e1543a4fbfb6b023dd-1-
+(epstopdf)                    date: 2026-11-26 22:57:36
+(epstopdf)                    size: 3132167 bytes
+(epstopdf)             Output file: <tmp-ly/e385b94c52f9103cbda715162d9c4514-1-
 eps-converted-to.pdf>
-(epstopdf)                    date: 2026-02-28 12:37:11
-(epstopdf)                    size: 38975 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/20405f33bcc508e1543
-a4fbfb6b023dd-1-eps-converted-to.pdf tmp-ly/20405f33bcc508e1543a4fbfb6b023dd-1.
+(epstopdf)                    date: 2026-11-26 22:57:38
+(epstopdf)                    size: 40097 bytes
+(epstopdf)             Command: <repstopdf --outfile=tmp-ly/e385b94c52f9103cbda
+715162d9c4514-1-eps-converted-to.pdf tmp-ly/e385b94c52f9103cbda715162d9c4514-1.
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/20405f33bcc508e1543a4fbfb6b023dd-1-eps-converted-to.pdf, id=183, 250.93
-75pt x 90.3375pt>
-File: tmp-ly/20405f33bcc508e1543a4fbfb6b023dd-1-eps-converted-to.pdf Graphic fi
+<tmp-ly/e385b94c52f9103cbda715162d9c4514-1-eps-converted-to.pdf, id=86, 293.095
+pt x 141.52875pt>
+File: tmp-ly/e385b94c52f9103cbda715162d9c4514-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
-<use tmp-ly/20405f33bcc508e1543a4fbfb6b023dd-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/20405f33bcc508e1543a4fbfb6b023dd-1-eps-converte
+<use tmp-ly/e385b94c52f9103cbda715162d9c4514-1-eps-converted-to.pdf>
+Package luatex.def Info: tmp-ly/e385b94c52f9103cbda715162d9c4514-1-eps-converte
 d-to.pdf  used on input line 2.
-(luatex.def)             Requested size: 250.93687pt x 90.33727pt.
+(luatex.def)             Requested size: 293.09427pt x 141.5284pt.
 Module lyluatex Warning: Found something incompatible with `fragment`
 (lyluatex)               (or `relative`). Setting them to false.
 (lyluatex)               on input line 7
-Module lyluatex Info: Compiling score tmp-ly/edec1be466f7a2eb1a261a53dfcff6c8 wi
+Module lyluatex Info: Compiling score tmp-ly/6fc291b667793c3042a5f1fe14d84a01 wi
 th LilyPond executable 'lilypond'. on input line 7
-Package epstopdf Info: Source file: <tmp-ly/edec1be466f7a2eb1a261a53dfcff6c8-1.
+Package epstopdf Info: Source file: <tmp-ly/6fc291b667793c3042a5f1fe14d84a01-1.
 eps>
-(epstopdf)                    date: 2026-02-28 12:37:12
-(epstopdf)                    size: 3128583 bytes
-(epstopdf)             Output file: <tmp-ly/edec1be466f7a2eb1a261a53dfcff6c8-1-
+(epstopdf)                    date: 2026-11-26 22:57:38
+(epstopdf)                    size: 3132551 bytes
+(epstopdf)             Output file: <tmp-ly/6fc291b667793c3042a5f1fe14d84a01-1-
 eps-converted-to.pdf>
-(epstopdf)                    date: 2026-02-28 12:37:13
-(epstopdf)                    size: 39076 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/edec1be466f7a2eb1a2
-61a53dfcff6c8-1-eps-converted-to.pdf tmp-ly/edec1be466f7a2eb1a261a53dfcff6c8-1.
+(epstopdf)                    date: 2026-11-26 22:57:40
+(epstopdf)                    size: 40197 bytes
+(epstopdf)             Command: <repstopdf --outfile=tmp-ly/6fc291b667793c3042a
+5f1fe14d84a01-1-eps-converted-to.pdf tmp-ly/6fc291b667793c3042a5f1fe14d84a01-1.
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/edec1be466f7a2eb1a261a53dfcff6c8-1-eps-converted-to.pdf, id=184, 271.01
-25pt x 89.33376pt>
-File: tmp-ly/edec1be466f7a2eb1a261a53dfcff6c8-1-eps-converted-to.pdf Graphic fi
+<tmp-ly/6fc291b667793c3042a5f1fe14d84a01-1-eps-converted-to.pdf, id=87, 292.091
+25pt x 143.53625pt>
+File: tmp-ly/6fc291b667793c3042a5f1fe14d84a01-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
-<use tmp-ly/edec1be466f7a2eb1a261a53dfcff6c8-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/edec1be466f7a2eb1a261a53dfcff6c8-1-eps-converte
+<use tmp-ly/6fc291b667793c3042a5f1fe14d84a01-1-eps-converted-to.pdf>
+Package luatex.def Info: tmp-ly/6fc291b667793c3042a5f1fe14d84a01-1-eps-converte
 d-to.pdf  used on input line 2.
-(luatex.def)             Requested size: 271.01183pt x 89.33353pt.
+(luatex.def)             Requested size: 292.09052pt x 143.53589pt.
 Module lyluatex Warning: Found something incompatible with `fragment`
 (lyluatex)               (or `relative`). Setting them to false.
 (lyluatex)               on input line 9
-Module lyluatex Info: Compiling score tmp-ly/3d73859e58dd63b448c7d157b7988716 wi
+Module lyluatex Info: Compiling score tmp-ly/1618320ad81aec3f65a6652a428ecb0f wi
 th LilyPond executable 'lilypond'. on input line 9
-Package epstopdf Info: Source file: <tmp-ly/3d73859e58dd63b448c7d157b7988716-1.
+Package epstopdf Info: Source file: <tmp-ly/1618320ad81aec3f65a6652a428ecb0f-1.
 eps>
-(epstopdf)                    date: 2026-02-28 12:37:14
-(epstopdf)                    size: 3128414 bytes
-(epstopdf)             Output file: <tmp-ly/3d73859e58dd63b448c7d157b7988716-1-
+(epstopdf)                    date: 2026-11-26 22:57:41
+(epstopdf)                    size: 3132936 bytes
+(epstopdf)             Output file: <tmp-ly/1618320ad81aec3f65a6652a428ecb0f-1-
 eps-converted-to.pdf>
-(epstopdf)                    date: 2026-02-28 12:37:15
-(epstopdf)                    size: 38379 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/3d73859e58dd63b448c
-7d157b7988716-1-eps-converted-to.pdf tmp-ly/3d73859e58dd63b448c7d157b7988716-1.
+(epstopdf)                    date: 2026-11-26 22:57:42
+(epstopdf)                    size: 39589 bytes
+(epstopdf)             Command: <repstopdf --outfile=tmp-ly/1618320ad81aec3f65a
+6652a428ecb0f-1-eps-converted-to.pdf tmp-ly/1618320ad81aec3f65a6652a428ecb0f-1.
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/3d73859e58dd63b448c7d157b7988716-1-eps-converted-to.pdf, id=185, 274.02
-374pt x 90.3375pt>
-File: tmp-ly/3d73859e58dd63b448c7d157b7988716-1-eps-converted-to.pdf Graphic fi
+<tmp-ly/1618320ad81aec3f65a6652a428ecb0f-1-eps-converted-to.pdf, id=88, 290.083
+76pt x 145.54375pt>
+File: tmp-ly/1618320ad81aec3f65a6652a428ecb0f-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
-<use tmp-ly/3d73859e58dd63b448c7d157b7988716-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/3d73859e58dd63b448c7d157b7988716-1-eps-converte
+<use tmp-ly/1618320ad81aec3f65a6652a428ecb0f-1-eps-converted-to.pdf>
+Package luatex.def Info: tmp-ly/1618320ad81aec3f65a6652a428ecb0f-1-eps-converte
 d-to.pdf  used on input line 2.
-(luatex.def)             Requested size: 274.02307pt x 90.33727pt.
+(luatex.def)             Requested size: 290.08304pt x 145.54338pt.
 
-Underfull \vbox (badness 6236) has occurred while \output is active []
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[7<./tmp-ly/20405f33bcc508e1543a4fbfb6b023dd-1-eps-converted-to.pdf><./tmp-ly/ed
-ec1be466f7a2eb1a261a53dfcff6c8-1-eps-converted-to.pdf><./tmp-ly/3d73859e58dd63b4
-48c7d157b7988716-1-eps-converted-to.pdf>]
+[7<./tmp-ly/e385b94c52f9103cbda715162d9c4514-1-eps-converted-to.pdf><./tmp-ly/6f
+c291b667793c3042a5f1fe14d84a01-1-eps-converted-to.pdf>]
 Module lyluatex Warning: Found something incompatible with `fragment`
 (lyluatex)               (or `relative`). Setting them to false.
 (lyluatex)               on input line 11
-Module lyluatex Info: Compiling score tmp-ly/020ee23fa348f4c9112651a01941d70f wi
+Module lyluatex Info: Compiling score tmp-ly/4e418d40a71c8b3adbf56413463dacbd wi
 th LilyPond executable 'lilypond'. on input line 11
-Package epstopdf Info: Source file: <tmp-ly/020ee23fa348f4c9112651a01941d70f-1.
+Package epstopdf Info: Source file: <tmp-ly/4e418d40a71c8b3adbf56413463dacbd-1.
 eps>
-(epstopdf)                    date: 2026-02-28 12:37:16
-(epstopdf)                    size: 3125407 bytes
-(epstopdf)             Output file: <tmp-ly/020ee23fa348f4c9112651a01941d70f-1-
+(epstopdf)                    date: 2026-11-26 22:57:43
+(epstopdf)                    size: 3129034 bytes
+(epstopdf)             Output file: <tmp-ly/4e418d40a71c8b3adbf56413463dacbd-1-
 eps-converted-to.pdf>
-(epstopdf)                    date: 2026-02-28 12:37:17
-(epstopdf)                    size: 36377 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/020ee23fa348f4c9112
-651a01941d70f-1-eps-converted-to.pdf tmp-ly/020ee23fa348f4c9112651a01941d70f-1.
+(epstopdf)                    date: 2026-11-26 22:57:44
+(epstopdf)                    size: 37330 bytes
+(epstopdf)             Command: <repstopdf --outfile=tmp-ly/4e418d40a71c8b3adbf
+56413463dacbd-1-eps-converted-to.pdf tmp-ly/4e418d40a71c8b3adbf56413463dacbd-1.
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/020ee23fa348f4c9112651a01941d70f-1-eps-converted-to.pdf, id=232, 204.76
-5pt x 89.33376pt>
-File: tmp-ly/020ee23fa348f4c9112651a01941d70f-1-eps-converted-to.pdf Graphic fi
+<tmp-ly/4e418d40a71c8b3adbf56413463dacbd-1-eps-converted-to.pdf, id=121, 211.79
+124pt x 148.555pt>
+File: tmp-ly/4e418d40a71c8b3adbf56413463dacbd-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
-<use tmp-ly/020ee23fa348f4c9112651a01941d70f-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/020ee23fa348f4c9112651a01941d70f-1-eps-converte
+<use tmp-ly/4e418d40a71c8b3adbf56413463dacbd-1-eps-converted-to.pdf>
+Package luatex.def Info: tmp-ly/4e418d40a71c8b3adbf56413463dacbd-1-eps-converte
 d-to.pdf  used on input line 2.
-(luatex.def)             Requested size: 204.76448pt x 89.33353pt.
+(luatex.def)             Requested size: 211.79073pt x 148.55463pt.
 )
 
-[8<./tmp-ly/020ee23fa348f4c9112651a01941d70f-1-eps-converted-to.pdf>]
+[8<./tmp-ly/1618320ad81aec3f65a6652a428ecb0f-1-eps-converted-to.pdf><./tmp-ly/4e
+418d40a71c8b3adbf56413463dacbd-1-eps-converted-to.pdf>]
 (./08-tropariaandkontakia.tex
 Underfull \hbox (badness 7397) in paragraph at lines 1--1
  |\TU/EBGaramond(0)/m/sc/17.28 󰆩󰆞󰆏󰆛󰅆󰆞󰅱󰅆 󰅆󰆈󰅚 
@@ -1689,55 +1399,55 @@ Underfull \hbox (badness 7186) in paragraph at lines 10--11
 Module lyluatex Warning: Found something incompatible with `fragment`
 (lyluatex)               (or `relative`). Setting them to false.
 (lyluatex)               on input line 15
-Module lyluatex Info: Compiling score tmp-ly/e4dfd8f250e177f52c8e101f75684513 wi
+Module lyluatex Info: Compiling score tmp-ly/d5735d398e641c430aefc7cea49d7843 wi
 th LilyPond executable 'lilypond'. on input line 15
-Package epstopdf Info: Source file: <tmp-ly/e4dfd8f250e177f52c8e101f75684513-1.
+Package epstopdf Info: Source file: <tmp-ly/d5735d398e641c430aefc7cea49d7843-1.
 eps>
-(epstopdf)                    date: 2025-03-04 17:21:17
-(epstopdf)                    size: 1348507 bytes
-(epstopdf)             Output file: <tmp-ly/e4dfd8f250e177f52c8e101f75684513-1-
+(epstopdf)                    date: 2026-11-26 22:57:45
+(epstopdf)                    size: 1351664 bytes
+(epstopdf)             Output file: <tmp-ly/d5735d398e641c430aefc7cea49d7843-1-
 eps-converted-to.pdf>
-(epstopdf)                    date: 2025-03-04 17:21:18
-(epstopdf)                    size: 34877 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/e4dfd8f250e177f52c8
-e101f75684513-1-eps-converted-to.pdf tmp-ly/e4dfd8f250e177f52c8e101f75684513-1.
+(epstopdf)                    date: 2026-11-26 22:57:46
+(epstopdf)                    size: 35721 bytes
+(epstopdf)             Command: <repstopdf --outfile=tmp-ly/d5735d398e641c430ae
+fc7cea49d7843-1-eps-converted-to.pdf tmp-ly/d5735d398e641c430aefc7cea49d7843-1.
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/e4dfd8f250e177f52c8e101f75684513-1-eps-converted-to.pdf, id=257, 209.78
-375pt x 56.21pt>
-File: tmp-ly/e4dfd8f250e177f52c8e101f75684513-1-eps-converted-to.pdf Graphic fi
+<tmp-ly/d5735d398e641c430aefc7cea49d7843-1-eps-converted-to.pdf, id=160, 216.81
+pt x 110.4125pt>
+File: tmp-ly/d5735d398e641c430aefc7cea49d7843-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
-<use tmp-ly/e4dfd8f250e177f52c8e101f75684513-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/e4dfd8f250e177f52c8e101f75684513-1-eps-converte
+<use tmp-ly/d5735d398e641c430aefc7cea49d7843-1-eps-converted-to.pdf>
+Package luatex.def Info: tmp-ly/d5735d398e641c430aefc7cea49d7843-1-eps-converte
 d-to.pdf  used on input line 2.
-(luatex.def)             Requested size: 209.78322pt x 56.20985pt.
+(luatex.def)             Requested size: 216.80946pt x 110.41222pt.
 Module lyluatex Warning: Found something incompatible with `fragment`
 (lyluatex)               (or `relative`). Setting them to false.
 (lyluatex)               on input line 17
-Module lyluatex Info: Compiling score tmp-ly/64929fc4f8efc3e8448899293f73f32a wi
+Module lyluatex Info: Compiling score tmp-ly/1c5797f2bcc8cbef3e935f90b50333b7 wi
 th LilyPond executable 'lilypond'. on input line 17
-Package epstopdf Info: Source file: <tmp-ly/64929fc4f8efc3e8448899293f73f32a-1.
+Package epstopdf Info: Source file: <tmp-ly/1c5797f2bcc8cbef3e935f90b50333b7-1.
 eps>
-(epstopdf)                    date: 2025-03-04 17:21:18
-(epstopdf)                    size: 1350844 bytes
-(epstopdf)             Output file: <tmp-ly/64929fc4f8efc3e8448899293f73f32a-1-
+(epstopdf)                    date: 2026-11-26 22:57:46
+(epstopdf)                    size: 1356648 bytes
+(epstopdf)             Output file: <tmp-ly/1c5797f2bcc8cbef3e935f90b50333b7-1-
 eps-converted-to.pdf>
-(epstopdf)                    date: 2025-03-04 17:21:19
-(epstopdf)                    size: 34882 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/64929fc4f8efc3e8448
-899293f73f32a-1-eps-converted-to.pdf tmp-ly/64929fc4f8efc3e8448899293f73f32a-1.
+(epstopdf)                    date: 2026-11-26 22:57:47
+(epstopdf)                    size: 36148 bytes
+(epstopdf)             Command: <repstopdf --outfile=tmp-ly/1c5797f2bcc8cbef3e9
+35f90b50333b7-1-eps-converted-to.pdf tmp-ly/1c5797f2bcc8cbef3e935f90b50333b7-1.
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/64929fc4f8efc3e8448899293f73f32a-1-eps-converted-to.pdf, id=258, 380.42
-125pt x 61.22874pt>
-File: tmp-ly/64929fc4f8efc3e8448899293f73f32a-1-eps-converted-to.pdf Graphic fi
+<tmp-ly/1c5797f2bcc8cbef3e935f90b50333b7-1-eps-converted-to.pdf, id=161, 388.45
+125pt x 123.46124pt>
+File: tmp-ly/1c5797f2bcc8cbef3e935f90b50333b7-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
-<use tmp-ly/64929fc4f8efc3e8448899293f73f32a-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/64929fc4f8efc3e8448899293f73f32a-1-eps-converte
+<use tmp-ly/1c5797f2bcc8cbef3e935f90b50333b7-1-eps-converted-to.pdf>
+Package luatex.def Info: tmp-ly/1c5797f2bcc8cbef3e935f90b50333b7-1-eps-converte
 d-to.pdf  used on input line 2.
-(luatex.def)             Requested size: 380.4203pt x 61.22858pt.
+(luatex.def)             Requested size: 388.45029pt x 123.46092pt.
 File: img/border1-L.png Graphic file (type png)
 <use img/border1-L.png>
 Package luatex.def Info: img/border1-L.png  used on input line 21.
@@ -1754,8 +1464,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 21--135
 
 
 
-[11<./tmp-ly/e4dfd8f250e177f52c8e101f75684513-1-eps-converted-to.pdf><./tmp-ly/6
-4929fc4f8efc3e8448899293f73f32a-1-eps-converted-to.pdf>]
+[11<./tmp-ly/d5735d398e641c430aefc7cea49d7843-1-eps-converted-to.pdf><./tmp-ly/1
+c5797f2bcc8cbef3e935f90b50333b7-1-eps-converted-to.pdf>]
 
 [12] (./10-epistle.tex
 Underfull \hbox (badness 10000) in paragraph at lines 1--1
@@ -1797,7 +1507,7 @@ eps-converted-to.pdf>
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/d29a463e56cbc2adf26009d0da4a7ddd-1-eps-converted-to.pdf, id=296, 146.54
+<tmp-ly/d29a463e56cbc2adf26009d0da4a7ddd-1-eps-converted-to.pdf, id=200, 146.54
 75pt x 109.40875pt>
 File: tmp-ly/d29a463e56cbc2adf26009d0da4a7ddd-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
@@ -1823,7 +1533,7 @@ eps-converted-to.pdf>
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/68ca40c1ffb63f0d4cd418d9c5dfb3c0-1-eps-converted-to.pdf, id=297, 260.97
+<tmp-ly/68ca40c1ffb63f0d4cd418d9c5dfb3c0-1-eps-converted-to.pdf, id=201, 260.97
 5pt x 111.41624pt>
 File: tmp-ly/68ca40c1ffb63f0d4cd418d9c5dfb3c0-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
@@ -1834,34 +1544,34 @@ d-to.pdf  used on input line 2.
 Module lyluatex Warning: Found something incompatible with `fragment`
 (lyluatex)               (or `relative`). Setting them to false.
 (lyluatex)               on input line 25
-Module lyluatex Info: Compiling score tmp-ly/1be593f593d4147ee547771fecffb3cb wi
+Module lyluatex Info: Compiling score tmp-ly/335c8d8b29a15a89b81080db1fc5ce87 wi
 th LilyPond executable 'lilypond'. on input line 25
-Package epstopdf Info: Source file: <tmp-ly/1be593f593d4147ee547771fecffb3cb-1.
+Package epstopdf Info: Source file: <tmp-ly/335c8d8b29a15a89b81080db1fc5ce87-1.
 eps>
-(epstopdf)                    date: 2025-03-04 17:21:22
-(epstopdf)                    size: 1358760 bytes
-(epstopdf)             Output file: <tmp-ly/1be593f593d4147ee547771fecffb3cb-1-
+(epstopdf)                    date: 2026-11-26 22:57:48
+(epstopdf)                    size: 1358835 bytes
+(epstopdf)             Output file: <tmp-ly/335c8d8b29a15a89b81080db1fc5ce87-1-
 eps-converted-to.pdf>
-(epstopdf)                    date: 2025-03-04 17:21:23
-(epstopdf)                    size: 38288 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/1be593f593d4147ee54
-7771fecffb3cb-1-eps-converted-to.pdf tmp-ly/1be593f593d4147ee547771fecffb3cb-1.
+(epstopdf)                    date: 2026-11-26 22:57:49
+(epstopdf)                    size: 38275 bytes
+(epstopdf)             Command: <repstopdf --outfile=tmp-ly/335c8d8b29a15a89b81
+080db1fc5ce87-1-eps-converted-to.pdf tmp-ly/335c8d8b29a15a89b81080db1fc5ce87-1.
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/1be593f593d4147ee547771fecffb3cb-1-eps-converted-to.pdf, id=298, 266.99
+<tmp-ly/335c8d8b29a15a89b81080db1fc5ce87-1-eps-converted-to.pdf, id=202, 266.99
 75pt x 125.46875pt>
-File: tmp-ly/1be593f593d4147ee547771fecffb3cb-1-eps-converted-to.pdf Graphic fi
+File: tmp-ly/335c8d8b29a15a89b81080db1fc5ce87-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
-<use tmp-ly/1be593f593d4147ee547771fecffb3cb-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/1be593f593d4147ee547771fecffb3cb-1-eps-converte
+<use tmp-ly/335c8d8b29a15a89b81080db1fc5ce87-1-eps-converted-to.pdf>
+Package luatex.def Info: tmp-ly/335c8d8b29a15a89b81080db1fc5ce87-1-eps-converte
 d-to.pdf  used on input line 2.
 (luatex.def)             Requested size: 266.99683pt x 125.46843pt.
 )
 
 [16<./tmp-ly/d29a463e56cbc2adf26009d0da4a7ddd-1-eps-converted-to.pdf><./tmp-ly/6
-8ca40c1ffb63f0d4cd418d9c5dfb3c0-1-eps-converted-to.pdf><./tmp-ly/1be593f593d4147
-ee547771fecffb3cb-1-eps-converted-to.pdf>] (./12-augmentedlitany.tex
+8ca40c1ffb63f0d4cd418d9c5dfb3c0-1-eps-converted-to.pdf><./tmp-ly/335c8d8b29a15a8
+9b81080db1fc5ce87-1-eps-converted-to.pdf>] (./12-augmentedlitany.tex
 Underfull \hbox (badness 10000) in paragraph at lines 1--1
  |\TU/EBGaramond(0)/m/sc/17.28 󰅆󰆭󰅩󰌶󰆇󰅞󰆈󰆩󰅞󰅚 󰆁
 󰅱󰆩󰅆󰆈󰆽| 
@@ -1885,7 +1595,7 @@ a944acfbfd3f0-1-eps-converted-to.pdf tmp-ly/651f1e457c86f42b784a944acfbfd3f0-1.
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/651f1e457c86f42b784a944acfbfd3f0-1-eps-converted-to.pdf, id=336, 188.70
+<tmp-ly/651f1e457c86f42b784a944acfbfd3f0-1-eps-converted-to.pdf, id=239, 188.70
 5pt x 103.38625pt>
 File: tmp-ly/651f1e457c86f42b784a944acfbfd3f0-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
@@ -1911,7 +1621,7 @@ eps-converted-to.pdf>
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/87f67ad8040f6e8c45360c868c174fe7-1-eps-converted-to.pdf, id=337, 289.08
+<tmp-ly/87f67ad8040f6e8c45360c868c174fe7-1-eps-converted-to.pdf, id=240, 289.08
 pt x 106.3975pt>
 File: tmp-ly/87f67ad8040f6e8c45360c868c174fe7-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
@@ -1937,7 +1647,7 @@ eps-converted-to.pdf>
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/0d5d66886c2b1cfe8c254e74df74f6f6-1-eps-converted-to.pdf, id=338, 336.25
+<tmp-ly/0d5d66886c2b1cfe8c254e74df74f6f6-1-eps-converted-to.pdf, id=241, 336.25
 626pt x 105.39375pt>
 File: tmp-ly/0d5d66886c2b1cfe8c254e74df74f6f6-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
@@ -1955,20 +1665,18 @@ Underfull \hbox (badness 10000) in paragraph at lines 14--14
  []
 
 
-
-[18]
-Underfull \hbox (badness 6477) in paragraph at lines 33--34
+Underfull \hbox (badness 6477) in paragraph at lines 31--32
  [][]\TU/EBGaramond(0)/m/it/12 (Here may be in-serted ad-di-tional pe-ti-tions) 
  []
 
 
 
-[19]
+[18]
 Module lyluatex Warning: Found something incompatible with `fragment`
 (lyluatex)               (or `relative`). Setting them to false.
-(lyluatex)               on input line 39
+(lyluatex)               on input line 37
 Module lyluatex Info: Compiling score tmp-ly/787df21e25d3f50236bffe3828377653 wi
-th LilyPond executable 'lilypond'. on input line 39
+th LilyPond executable 'lilypond'. on input line 37
 Package epstopdf Info: Source file: <tmp-ly/787df21e25d3f50236bffe3828377653-1.
 eps>
 (epstopdf)                    date: 2026-02-28 12:37:23
@@ -1982,7 +1690,7 @@ ffe3828377653-1-eps-converted-to.pdf tmp-ly/787df21e25d3f50236bffe3828377653-1.
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/787df21e25d3f50236bffe3828377653-1-eps-converted-to.pdf, id=382, 122.45
+<tmp-ly/787df21e25d3f50236bffe3828377653-1-eps-converted-to.pdf, id=282, 122.45
 75pt x 101.37875pt>
 File: tmp-ly/787df21e25d3f50236bffe3828377653-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
@@ -1992,8 +1700,9 @@ d-to.pdf  used on input line 2.
 (luatex.def)             Requested size: 122.45718pt x 101.3785pt.
 )
 
-[20<./tmp-ly/787df21e25d3f50236bffe3828377653-1-eps-converted-to.pdf>]
-(./13-litanyofthecatechumens.tex
+[19<./tmp-ly/787df21e25d3f50236bffe3828377653-1-eps-converted-to.pdf>]
+
+[20] (./13-litanyofthecatechumens.tex
 Underfull \hbox (badness 4242) in paragraph at lines 1--1
  |\TU/EBGaramond(0)/m/sc/17.28 󰆁󰅱󰆩󰅆󰆈󰆽 󰆏󰅨 󰆩󰅮󰅞 
 󰅔󰅆󰆩󰌶󰅞󰌶󰅔󰅮󰆭󰌶󰆇󰅞󰆈󰆢| 
@@ -2060,7 +1769,7 @@ beb7ee8cfc945-1-eps-converted-to.pdf tmp-ly/16dfca5d8d246a5564fbeb7ee8cfc945-1.
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/16dfca5d8d246a5564fbeb7ee8cfc945-1-eps-converted-to.pdf, id=403, 289.08
+<tmp-ly/16dfca5d8d246a5564fbeb7ee8cfc945-1-eps-converted-to.pdf, id=306, 289.08
 pt x 106.3975pt>
 File: tmp-ly/16dfca5d8d246a5564fbeb7ee8cfc945-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
@@ -2097,7 +1806,7 @@ eps-converted-to.pdf>
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/a2690ab0ea692865463949c608df7e86-1-eps-converted-to.pdf, id=418, 183.68
+<tmp-ly/a2690ab0ea692865463949c608df7e86-1-eps-converted-to.pdf, id=322, 183.68
 625pt x 103.38625pt>
 File: tmp-ly/a2690ab0ea692865463949c608df7e86-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
@@ -2123,7 +1832,7 @@ dbad0c3558ed9-1-eps-converted-to.pdf tmp-ly/99dbe4e50310c5d0c27dbad0c3558ed9-1.
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/99dbe4e50310c5d0c27dbad0c3558ed9-1-eps-converted-to.pdf, id=419, 120.45
+<tmp-ly/99dbe4e50310c5d0c27dbad0c3558ed9-1-eps-converted-to.pdf, id=323, 120.45
 pt x 101.37875pt>
 File: tmp-ly/99dbe4e50310c5d0c27dbad0c3558ed9-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
@@ -2241,7 +1950,7 @@ eps-converted-to.pdf>
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/37163d957c0c1ea4aea4ef800fb5afa4-1-eps-converted-to.pdf, id=448, 336.25
+<tmp-ly/37163d957c0c1ea4aea4ef800fb5afa4-1-eps-converted-to.pdf, id=352, 336.25
 626pt x 109.40875pt>
 File: tmp-ly/37163d957c0c1ea4aea4ef800fb5afa4-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
@@ -2355,7 +2064,7 @@ ba59ada581f41-1-eps-converted-to.pdf tmp-ly/e8b66e1fa797cdb7a5eba59ada581f41-1.
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/e8b66e1fa797cdb7a5eba59ada581f41-1-eps-converted-to.pdf, id=483, 229.85
+<tmp-ly/e8b66e1fa797cdb7a5eba59ada581f41-1-eps-converted-to.pdf, id=386, 229.85
 875pt x 111.41624pt>
 File: tmp-ly/e8b66e1fa797cdb7a5eba59ada581f41-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
@@ -2459,7 +2168,7 @@ f1e3b621f5b7b-1-eps-converted-to.pdf tmp-ly/b4e6fb2c1ba81944664f1e3b621f5b7b-1.
 eps>
 (epstopdf)             \includegraphics on input line 4.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/b4e6fb2c1ba81944664f1e3b621f5b7b-1-eps-converted-to.pdf, id=501, 390.45
+<tmp-ly/b4e6fb2c1ba81944664f1e3b621f5b7b-1-eps-converted-to.pdf, id=404, 390.45
 876pt x 112.42pt>
 File: tmp-ly/b4e6fb2c1ba81944664f1e3b621f5b7b-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
@@ -2480,7 +2189,7 @@ f1e3b621f5b7b-2-eps-converted-to.pdf tmp-ly/b4e6fb2c1ba81944664f1e3b621f5b7b-2.
 eps>
 (epstopdf)             \includegraphics on input line 7.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/b4e6fb2c1ba81944664f1e3b621f5b7b-2-eps-converted-to.pdf, id=502, 390.45
+<tmp-ly/b4e6fb2c1ba81944664f1e3b621f5b7b-2-eps-converted-to.pdf, id=405, 390.45
 876pt x 111.41624pt>
 File: tmp-ly/b4e6fb2c1ba81944664f1e3b621f5b7b-2-eps-converted-to.pdf Graphic fi
 le (type pdf)
@@ -2508,29 +2217,29 @@ Underfull \hbox (badness 7944) in paragraph at lines 1--1
 Module lyluatex Warning: Found something incompatible with `fragment`
 (lyluatex)               (or `relative`). Setting them to false.
 (lyluatex)               on input line 5
-Module lyluatex Info: Compiling score tmp-ly/e5b4642e3e0ec5c3f6ee3a90ed52f7b3 wi
+Module lyluatex Info: Compiling score tmp-ly/69cac305534e1a0aa8adda0a2897194f wi
 th LilyPond executable 'lilypond'. on input line 5
-Package epstopdf Info: Source file: <tmp-ly/e5b4642e3e0ec5c3f6ee3a90ed52f7b3-1.
+Package epstopdf Info: Source file: <tmp-ly/69cac305534e1a0aa8adda0a2897194f-1.
 eps>
-(epstopdf)                    date: 2025-03-04 17:21:29
-(epstopdf)                    size: 1350797 bytes
-(epstopdf)             Output file: <tmp-ly/e5b4642e3e0ec5c3f6ee3a90ed52f7b3-1-
+(epstopdf)                    date: 2026-11-26 22:57:50
+(epstopdf)                    size: 1350859 bytes
+(epstopdf)             Output file: <tmp-ly/69cac305534e1a0aa8adda0a2897194f-1-
 eps-converted-to.pdf>
-(epstopdf)                    date: 2025-03-04 17:21:30
-(epstopdf)                    size: 35176 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/e5b4642e3e0ec5c3f6e
-e3a90ed52f7b3-1-eps-converted-to.pdf tmp-ly/e5b4642e3e0ec5c3f6ee3a90ed52f7b3-1.
+(epstopdf)                    date: 2026-11-26 22:57:51
+(epstopdf)                    size: 35200 bytes
+(epstopdf)             Command: <repstopdf --outfile=tmp-ly/69cac305534e1a0aa8a
+dda0a2897194f-1-eps-converted-to.pdf tmp-ly/69cac305534e1a0aa8adda0a2897194f-1.
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/e5b4642e3e0ec5c3f6ee3a90ed52f7b3-1-eps-converted-to.pdf, id=531, 261.97
-874pt x 106.3975pt>
-File: tmp-ly/e5b4642e3e0ec5c3f6ee3a90ed52f7b3-1-eps-converted-to.pdf Graphic fi
+<tmp-ly/69cac305534e1a0aa8adda0a2897194f-1-eps-converted-to.pdf, id=434, 261.97
+874pt x 104.39pt>
+File: tmp-ly/69cac305534e1a0aa8adda0a2897194f-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
-<use tmp-ly/e5b4642e3e0ec5c3f6ee3a90ed52f7b3-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/e5b4642e3e0ec5c3f6ee3a90ed52f7b3-1-eps-converte
+<use tmp-ly/69cac305534e1a0aa8adda0a2897194f-1-eps-converted-to.pdf>
+Package luatex.def Info: tmp-ly/69cac305534e1a0aa8adda0a2897194f-1-eps-converte
 d-to.pdf  used on input line 2.
-(luatex.def)             Requested size: 261.9781pt x 106.39723pt.
+(luatex.def)             Requested size: 261.9781pt x 104.38972pt.
 Package marginnote Info: Margin note 41.1 is on absolute page 41 on input line 
 5.
 Package marginnote Info: xpos seems to be 418.14807pt on input line 5.
@@ -2541,7 +2250,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 9--9
 
 
 
-[37<./tmp-ly/e5b4642e3e0ec5c3f6ee3a90ed52f7b3-1-eps-converted-to.pdf>]
+[37<./tmp-ly/69cac305534e1a0aa8adda0a2897194f-1-eps-converted-to.pdf>]
 Module lyluatex Warning: Found something incompatible with `fragment`
 (lyluatex)               (or `relative`). Setting them to false.
 (lyluatex)               on input line 18
@@ -2584,7 +2293,7 @@ f6f57310578aa-1-eps-converted-to.pdf tmp-ly/aa0499ed96b5b36cc44f6f57310578aa-1.
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/aa0499ed96b5b36cc44f6f57310578aa-1-eps-converted-to.pdf, id=547, 159.59
+<tmp-ly/aa0499ed96b5b36cc44f6f57310578aa-1-eps-converted-to.pdf, id=450, 159.59
 625pt x 109.40875pt>
 File: tmp-ly/aa0499ed96b5b36cc44f6f57310578aa-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
@@ -2762,7 +2471,7 @@ eps-converted-to.pdf>
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/2086a6ee73ffd3a6fe32b62d81836a98-1-eps-converted-to.pdf, id=577, 146.54
+<tmp-ly/2086a6ee73ffd3a6fe32b62d81836a98-1-eps-converted-to.pdf, id=481, 146.54
 75pt x 109.40875pt>
 File: tmp-ly/2086a6ee73ffd3a6fe32b62d81836a98-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
@@ -2807,82 +2516,82 @@ Underfull \hbox (badness 10000) in paragraph at lines 12--12
 Module lyluatex Warning: Found something incompatible with `fragment`
 (lyluatex)               (or `relative`). Setting them to false.
 (lyluatex)               on input line 20
-Module lyluatex Info: Compiling score tmp-ly/9f55a81a0500315af2a2f7d9c122c618 wi
+Module lyluatex Info: Compiling score tmp-ly/2014f95c8aeb1a91508cc5d7ca0c597c wi
 th LilyPond executable 'lilypond'. on input line 20
-Package epstopdf Info: Source file: <tmp-ly/9f55a81a0500315af2a2f7d9c122c618-1.
+Package epstopdf Info: Source file: <tmp-ly/2014f95c8aeb1a91508cc5d7ca0c597c-1.
 eps>
-(epstopdf)                    date: 2025-03-04 17:21:33
-(epstopdf)                    size: 1353828 bytes
-(epstopdf)             Output file: <tmp-ly/9f55a81a0500315af2a2f7d9c122c618-1-
+(epstopdf)                    date: 2026-11-26 22:57:52
+(epstopdf)                    size: 1353903 bytes
+(epstopdf)             Output file: <tmp-ly/2014f95c8aeb1a91508cc5d7ca0c597c-1-
 eps-converted-to.pdf>
-(epstopdf)                    date: 2025-03-04 17:21:34
-(epstopdf)                    size: 34688 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/9f55a81a0500315af2a
-2f7d9c122c618-1-eps-converted-to.pdf tmp-ly/9f55a81a0500315af2a2f7d9c122c618-1.
+(epstopdf)                    date: 2026-11-26 22:57:53
+(epstopdf)                    size: 34671 bytes
+(epstopdf)             Command: <repstopdf --outfile=tmp-ly/2014f95c8aeb1a91508
+cc5d7ca0c597c-1-eps-converted-to.pdf tmp-ly/2014f95c8aeb1a91508cc5d7ca0c597c-1.
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/9f55a81a0500315af2a2f7d9c122c618-1-eps-converted-to.pdf, id=592, 296.10
-625pt x 122.4575pt>
-File: tmp-ly/9f55a81a0500315af2a2f7d9c122c618-1-eps-converted-to.pdf Graphic fi
+<tmp-ly/2014f95c8aeb1a91508cc5d7ca0c597c-1-eps-converted-to.pdf, id=496, 296.10
+625pt x 115.43124pt>
+File: tmp-ly/2014f95c8aeb1a91508cc5d7ca0c597c-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
-<use tmp-ly/9f55a81a0500315af2a2f7d9c122c618-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/9f55a81a0500315af2a2f7d9c122c618-1-eps-converte
+<use tmp-ly/2014f95c8aeb1a91508cc5d7ca0c597c-1-eps-converted-to.pdf>
+Package luatex.def Info: tmp-ly/2014f95c8aeb1a91508cc5d7ca0c597c-1-eps-converte
 d-to.pdf  used on input line 2.
-(luatex.def)             Requested size: 296.10551pt x 122.45718pt.
+(luatex.def)             Requested size: 296.10551pt x 115.43095pt.
 
-Underfull \vbox (badness 7012) has occurred while \output is active []
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[45<./tmp-ly/9f55a81a0500315af2a2f7d9c122c618-1-eps-converted-to.pdf>]
+[45<./tmp-ly/2014f95c8aeb1a91508cc5d7ca0c597c-1-eps-converted-to.pdf>]
 Module lyluatex Warning: Found something incompatible with `fragment`
 (lyluatex)               (or `relative`). Setting them to false.
 (lyluatex)               on input line 25
-Module lyluatex Info: Compiling score tmp-ly/97c4aaf72077a7a51ee8ef0e5001df63 wi
+Module lyluatex Info: Compiling score tmp-ly/83de68d5b663be7d4db34ff17084cdfd wi
 th LilyPond executable 'lilypond'. on input line 25
-Package epstopdf Info: Source file: <tmp-ly/97c4aaf72077a7a51ee8ef0e5001df63-1.
+Package epstopdf Info: Source file: <tmp-ly/83de68d5b663be7d4db34ff17084cdfd-1.
 eps>
-(epstopdf)                    date: 2025-03-04 17:21:34
-(epstopdf)                    size: 1354151 bytes
-(epstopdf)             Output file: <tmp-ly/97c4aaf72077a7a51ee8ef0e5001df63-1-
+(epstopdf)                    date: 2026-11-26 22:57:53
+(epstopdf)                    size: 1354226 bytes
+(epstopdf)             Output file: <tmp-ly/83de68d5b663be7d4db34ff17084cdfd-1-
 eps-converted-to.pdf>
-(epstopdf)                    date: 2025-03-04 17:21:35
-(epstopdf)                    size: 36353 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/97c4aaf72077a7a51ee
-8ef0e5001df63-1-eps-converted-to.pdf tmp-ly/97c4aaf72077a7a51ee8ef0e5001df63-1.
+(epstopdf)                    date: 2026-11-26 22:57:54
+(epstopdf)                    size: 36356 bytes
+(epstopdf)             Command: <repstopdf --outfile=tmp-ly/83de68d5b663be7d4db
+34ff17084cdfd-1-eps-converted-to.pdf tmp-ly/83de68d5b663be7d4db34ff17084cdfd-1.
 eps>
 (epstopdf)             \includegraphics on input line 4.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/97c4aaf72077a7a51ee8ef0e5001df63-1-eps-converted-to.pdf, id=607, 390.45
+<tmp-ly/83de68d5b663be7d4db34ff17084cdfd-1-eps-converted-to.pdf, id=511, 390.45
 876pt x 108.405pt>
-File: tmp-ly/97c4aaf72077a7a51ee8ef0e5001df63-1-eps-converted-to.pdf Graphic fi
+File: tmp-ly/83de68d5b663be7d4db34ff17084cdfd-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
-<use tmp-ly/97c4aaf72077a7a51ee8ef0e5001df63-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/97c4aaf72077a7a51ee8ef0e5001df63-1-eps-converte
+<use tmp-ly/83de68d5b663be7d4db34ff17084cdfd-1-eps-converted-to.pdf>
+Package luatex.def Info: tmp-ly/83de68d5b663be7d4db34ff17084cdfd-1-eps-converte
 d-to.pdf  used on input line 4.
 (luatex.def)             Requested size: 390.4578pt x 108.40472pt.
-Package epstopdf Info: Source file: <tmp-ly/97c4aaf72077a7a51ee8ef0e5001df63-2.
+Package epstopdf Info: Source file: <tmp-ly/83de68d5b663be7d4db34ff17084cdfd-2.
 eps>
-(epstopdf)                    date: 2025-03-04 17:21:34
-(epstopdf)                    size: 1353746 bytes
-(epstopdf)             Output file: <tmp-ly/97c4aaf72077a7a51ee8ef0e5001df63-2-
+(epstopdf)                    date: 2026-11-26 22:57:53
+(epstopdf)                    size: 1353821 bytes
+(epstopdf)             Output file: <tmp-ly/83de68d5b663be7d4db34ff17084cdfd-2-
 eps-converted-to.pdf>
-(epstopdf)                    date: 2025-03-04 17:21:36
-(epstopdf)                    size: 36342 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/97c4aaf72077a7a51ee
-8ef0e5001df63-2-eps-converted-to.pdf tmp-ly/97c4aaf72077a7a51ee8ef0e5001df63-2.
+(epstopdf)                    date: 2026-11-26 22:57:55
+(epstopdf)                    size: 36352 bytes
+(epstopdf)             Command: <repstopdf --outfile=tmp-ly/83de68d5b663be7d4db
+34ff17084cdfd-2-eps-converted-to.pdf tmp-ly/83de68d5b663be7d4db34ff17084cdfd-2.
 eps>
 (epstopdf)             \includegraphics on input line 7.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/97c4aaf72077a7a51ee8ef0e5001df63-2-eps-converted-to.pdf, id=608, 390.45
-876pt x 113.42375pt>
-File: tmp-ly/97c4aaf72077a7a51ee8ef0e5001df63-2-eps-converted-to.pdf Graphic fi
+<tmp-ly/83de68d5b663be7d4db34ff17084cdfd-2-eps-converted-to.pdf, id=512, 390.45
+876pt x 111.41624pt>
+File: tmp-ly/83de68d5b663be7d4db34ff17084cdfd-2-eps-converted-to.pdf Graphic fi
 le (type pdf)
-<use tmp-ly/97c4aaf72077a7a51ee8ef0e5001df63-2-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/97c4aaf72077a7a51ee8ef0e5001df63-2-eps-converte
+<use tmp-ly/83de68d5b663be7d4db34ff17084cdfd-2-eps-converted-to.pdf>
+Package luatex.def Info: tmp-ly/83de68d5b663be7d4db34ff17084cdfd-2-eps-converte
 d-to.pdf  used on input line 7.
-(luatex.def)             Requested size: 390.4578pt x 113.42346pt.
+(luatex.def)             Requested size: 390.4578pt x 111.41597pt.
 )
 Underfull \hbox (badness 10000) in paragraph at lines 7--150
 
@@ -2890,59 +2599,59 @@ Underfull \hbox (badness 10000) in paragraph at lines 7--150
 
 
 
-[46<./tmp-ly/97c4aaf72077a7a51ee8ef0e5001df63-1-eps-converted-to.pdf><./tmp-ly/9
-7c4aaf72077a7a51ee8ef0e5001df63-2-eps-converted-to.pdf>] (./24-communion.tex
+[46<./tmp-ly/83de68d5b663be7d4db34ff17084cdfd-1-eps-converted-to.pdf><./tmp-ly/8
+3de68d5b663be7d4db34ff17084cdfd-2-eps-converted-to.pdf>] (./24-communion.tex
 Module lyluatex Warning: Found something incompatible with `fragment`
 (lyluatex)               (or `relative`). Setting them to false.
 (lyluatex)               on input line 5
-Module lyluatex Info: Compiling score tmp-ly/124f60390bec2984a63b0f38d2b14e6d wi
+Module lyluatex Info: Compiling score tmp-ly/0b457c4d5c9a16e956a953058d4790b6 wi
 th LilyPond executable 'lilypond'. on input line 5
-Package epstopdf Info: Source file: <tmp-ly/124f60390bec2984a63b0f38d2b14e6d-1.
+Package epstopdf Info: Source file: <tmp-ly/0b457c4d5c9a16e956a953058d4790b6-1.
 eps>
-(epstopdf)                    date: 2025-03-04 17:21:36
-(epstopdf)                    size: 1353391 bytes
-(epstopdf)             Output file: <tmp-ly/124f60390bec2984a63b0f38d2b14e6d-1-
+(epstopdf)                    date: 2026-11-26 22:57:55
+(epstopdf)                    size: 1353465 bytes
+(epstopdf)             Output file: <tmp-ly/0b457c4d5c9a16e956a953058d4790b6-1-
 eps-converted-to.pdf>
-(epstopdf)                    date: 2025-03-04 17:21:37
-(epstopdf)                    size: 36209 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/124f60390bec2984a63
-b0f38d2b14e6d-1-eps-converted-to.pdf tmp-ly/124f60390bec2984a63b0f38d2b14e6d-1.
+(epstopdf)                    date: 2026-11-26 22:57:56
+(epstopdf)                    size: 36220 bytes
+(epstopdf)             Command: <repstopdf --outfile=tmp-ly/0b457c4d5c9a16e956a
+953058d4790b6-1-eps-converted-to.pdf tmp-ly/0b457c4d5c9a16e956a953058d4790b6-1.
 eps>
 (epstopdf)             \includegraphics on input line 4.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/124f60390bec2984a63b0f38d2b14e6d-1-eps-converted-to.pdf, id=635, 390.45
-876pt x 109.40875pt>
-File: tmp-ly/124f60390bec2984a63b0f38d2b14e6d-1-eps-converted-to.pdf Graphic fi
+<tmp-ly/0b457c4d5c9a16e956a953058d4790b6-1-eps-converted-to.pdf, id=538, 390.45
+876pt x 108.405pt>
+File: tmp-ly/0b457c4d5c9a16e956a953058d4790b6-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
-<use tmp-ly/124f60390bec2984a63b0f38d2b14e6d-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/124f60390bec2984a63b0f38d2b14e6d-1-eps-converte
+<use tmp-ly/0b457c4d5c9a16e956a953058d4790b6-1-eps-converted-to.pdf>
+Package luatex.def Info: tmp-ly/0b457c4d5c9a16e956a953058d4790b6-1-eps-converte
 d-to.pdf  used on input line 4.
-(luatex.def)             Requested size: 390.4578pt x 109.40846pt.
-Package epstopdf Info: Source file: <tmp-ly/124f60390bec2984a63b0f38d2b14e6d-2.
+(luatex.def)             Requested size: 390.4578pt x 108.40472pt.
+Package epstopdf Info: Source file: <tmp-ly/0b457c4d5c9a16e956a953058d4790b6-2.
 eps>
-(epstopdf)                    date: 2025-03-04 17:21:36
-(epstopdf)                    size: 1353962 bytes
-(epstopdf)             Output file: <tmp-ly/124f60390bec2984a63b0f38d2b14e6d-2-
+(epstopdf)                    date: 2026-11-26 22:57:55
+(epstopdf)                    size: 1354037 bytes
+(epstopdf)             Output file: <tmp-ly/0b457c4d5c9a16e956a953058d4790b6-2-
 eps-converted-to.pdf>
-(epstopdf)                    date: 2025-03-04 17:21:38
-(epstopdf)                    size: 36100 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/124f60390bec2984a63
-b0f38d2b14e6d-2-eps-converted-to.pdf tmp-ly/124f60390bec2984a63b0f38d2b14e6d-2.
+(epstopdf)                    date: 2026-11-26 22:57:57
+(epstopdf)                    size: 36079 bytes
+(epstopdf)             Command: <repstopdf --outfile=tmp-ly/0b457c4d5c9a16e956a
+953058d4790b6-2-eps-converted-to.pdf tmp-ly/0b457c4d5c9a16e956a953058d4790b6-2.
 eps>
 (epstopdf)             \includegraphics on input line 7.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/124f60390bec2984a63b0f38d2b14e6d-2-eps-converted-to.pdf, id=636, 390.45
+<tmp-ly/0b457c4d5c9a16e956a953058d4790b6-2-eps-converted-to.pdf, id=539, 390.45
 876pt x 111.41624pt>
-File: tmp-ly/124f60390bec2984a63b0f38d2b14e6d-2-eps-converted-to.pdf Graphic fi
+File: tmp-ly/0b457c4d5c9a16e956a953058d4790b6-2-eps-converted-to.pdf Graphic fi
 le (type pdf)
-<use tmp-ly/124f60390bec2984a63b0f38d2b14e6d-2-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/124f60390bec2984a63b0f38d2b14e6d-2-eps-converte
+<use tmp-ly/0b457c4d5c9a16e956a953058d4790b6-2-eps-converted-to.pdf>
+Package luatex.def Info: tmp-ly/0b457c4d5c9a16e956a953058d4790b6-2-eps-converte
 d-to.pdf  used on input line 7.
 (luatex.def)             Requested size: 390.4578pt x 111.41597pt.
 )
 
-[47<./tmp-ly/124f60390bec2984a63b0f38d2b14e6d-1-eps-converted-to.pdf><./tmp-ly/1
-24f60390bec2984a63b0f38d2b14e6d-2-eps-converted-to.pdf>]
+[47<./tmp-ly/0b457c4d5c9a16e956a953058d4790b6-1-eps-converted-to.pdf><./tmp-ly/0
+b457c4d5c9a16e956a953058d4790b6-2-eps-converted-to.pdf>]
 
 [48] (./26-dismissal.tex
 Underfull \hbox (badness 10000) in paragraph at lines 1--1
@@ -3066,7 +2775,7 @@ cfd13d4a2573b-1-eps-converted-to.pdf tmp-ly/4c6e2d78d7a43c6f0a5cfd13d4a2573b-1.
 eps>
 (epstopdf)             \includegraphics on input line 2.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/4c6e2d78d7a43c6f0a5cfd13d4a2573b-1-eps-converted-to.pdf, id=669, 190.71
+<tmp-ly/4c6e2d78d7a43c6f0a5cfd13d4a2573b-1-eps-converted-to.pdf, id=572, 190.71
 25pt x 112.42pt>
 File: tmp-ly/4c6e2d78d7a43c6f0a5cfd13d4a2573b-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
@@ -3083,50 +2792,50 @@ Underfull \vbox (badness 1019) has occurred while \output is active []
 Module lyluatex Warning: Found something incompatible with `fragment`
 (lyluatex)               (or `relative`). Setting them to false.
 (lyluatex)               on input line 19
-Module lyluatex Info: Compiling score tmp-ly/cfe2518bef22b1763f402e247a2476c6 wi
+Module lyluatex Info: Compiling score tmp-ly/fb64c61f2f760e28fef6c9a2da21ed31 wi
 th LilyPond executable 'lilypond'. on input line 19
-Package epstopdf Info: Source file: <tmp-ly/cfe2518bef22b1763f402e247a2476c6-1.
+Package epstopdf Info: Source file: <tmp-ly/fb64c61f2f760e28fef6c9a2da21ed31-1.
 eps>
-(epstopdf)                    date: 2025-03-04 21:53:09
-(epstopdf)                    size: 3131330 bytes
-(epstopdf)             Output file: <tmp-ly/cfe2518bef22b1763f402e247a2476c6-1-
+(epstopdf)                    date: 2026-11-26 22:57:57
+(epstopdf)                    size: 169420 bytes
+(epstopdf)             Output file: <tmp-ly/fb64c61f2f760e28fef6c9a2da21ed31-1-
 eps-converted-to.pdf>
-(epstopdf)                    date: 2025-03-04 21:53:10
-(epstopdf)                    size: 225597 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/cfe2518bef22b1763f4
-02e247a2476c6-1-eps-converted-to.pdf tmp-ly/cfe2518bef22b1763f402e247a2476c6-1.
+(epstopdf)                    date: 2026-11-26 22:57:58
+(epstopdf)                    size: 27548 bytes
+(epstopdf)             Command: <repstopdf --outfile=tmp-ly/fb64c61f2f760e28fef
+6c9a2da21ed31-1-eps-converted-to.pdf tmp-ly/fb64c61f2f760e28fef6c9a2da21ed31-1.
 eps>
 (epstopdf)             \includegraphics on input line 4.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/cfe2518bef22b1763f402e247a2476c6-1-eps-converted-to.pdf, id=684, 425.59
-pt x 114.4275pt>
-File: tmp-ly/cfe2518bef22b1763f402e247a2476c6-1-eps-converted-to.pdf Graphic fi
+<tmp-ly/fb64c61f2f760e28fef6c9a2da21ed31-1-eps-converted-to.pdf, id=587, 390.45
+876pt x 112.42pt>
+File: tmp-ly/fb64c61f2f760e28fef6c9a2da21ed31-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
-<use tmp-ly/cfe2518bef22b1763f402e247a2476c6-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/cfe2518bef22b1763f402e247a2476c6-1-eps-converte
+<use tmp-ly/fb64c61f2f760e28fef6c9a2da21ed31-1-eps-converted-to.pdf>
+Package luatex.def Info: tmp-ly/fb64c61f2f760e28fef6c9a2da21ed31-1-eps-converte
 d-to.pdf  used on input line 4.
-(luatex.def)             Requested size: 425.58894pt x 114.42722pt.
-Package epstopdf Info: Source file: <tmp-ly/cfe2518bef22b1763f402e247a2476c6-2.
+(luatex.def)             Requested size: 390.4578pt x 112.41972pt.
+Package epstopdf Info: Source file: <tmp-ly/fb64c61f2f760e28fef6c9a2da21ed31-2.
 eps>
-(epstopdf)                    date: 2025-03-04 21:53:09
-(epstopdf)                    size: 3129229 bytes
-(epstopdf)             Output file: <tmp-ly/cfe2518bef22b1763f402e247a2476c6-2-
+(epstopdf)                    date: 2026-11-26 22:57:57
+(epstopdf)                    size: 173129 bytes
+(epstopdf)             Output file: <tmp-ly/fb64c61f2f760e28fef6c9a2da21ed31-2-
 eps-converted-to.pdf>
-(epstopdf)                    date: 2025-03-04 21:53:11
-(epstopdf)                    size: 36354 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/cfe2518bef22b1763f4
-02e247a2476c6-2-eps-converted-to.pdf tmp-ly/cfe2518bef22b1763f402e247a2476c6-2.
+(epstopdf)                    date: 2026-11-26 22:57:58
+(epstopdf)                    size: 28698 bytes
+(epstopdf)             Command: <repstopdf --outfile=tmp-ly/fb64c61f2f760e28fef
+6c9a2da21ed31-2-eps-converted-to.pdf tmp-ly/fb64c61f2f760e28fef6c9a2da21ed31-2.
 eps>
 (epstopdf)             \includegraphics on input line 7.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/cfe2518bef22b1763f402e247a2476c6-2-eps-converted-to.pdf, id=685, 390.45
-876pt x 111.41624pt>
-File: tmp-ly/cfe2518bef22b1763f402e247a2476c6-2-eps-converted-to.pdf Graphic fi
+<tmp-ly/fb64c61f2f760e28fef6c9a2da21ed31-2-eps-converted-to.pdf, id=588, 390.45
+876pt x 120.45pt>
+File: tmp-ly/fb64c61f2f760e28fef6c9a2da21ed31-2-eps-converted-to.pdf Graphic fi
 le (type pdf)
-<use tmp-ly/cfe2518bef22b1763f402e247a2476c6-2-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/cfe2518bef22b1763f402e247a2476c6-2-eps-converte
+<use tmp-ly/fb64c61f2f760e28fef6c9a2da21ed31-2-eps-converted-to.pdf>
+Package luatex.def Info: tmp-ly/fb64c61f2f760e28fef6c9a2da21ed31-2-eps-converte
 d-to.pdf  used on input line 7.
-(luatex.def)             Requested size: 390.4578pt x 111.41597pt.
+(luatex.def)             Requested size: 390.4578pt x 120.44969pt.
 Module lyluatex Warning: Found something incompatible with `fragment`
 (lyluatex)               (or `relative`). Setting them to false.
 (lyluatex)               on input line 22
@@ -3152,110 +2861,110 @@ Package luatex.def Info: tmp-ly/edd14e14779747ca99d9e221976ae74a-1-eps-converte
 d-to.pdf  used on input line 2.
 (luatex.def)             Requested size: 153.57336pt x 101.3785pt.
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
+Underfull \vbox (badness 8189) has occurred while \output is active []
 
 
 
-[51<./tmp-ly/cfe2518bef22b1763f402e247a2476c6-1-eps-converted-to.pdf><./tmp-ly/c
-fe2518bef22b1763f402e247a2476c6-2-eps-converted-to.pdf>]
+[51<./tmp-ly/fb64c61f2f760e28fef6c9a2da21ed31-1-eps-converted-to.pdf><./tmp-ly/f
+b64c61f2f760e28fef6c9a2da21ed31-2-eps-converted-to.pdf>]
 Module lyluatex Warning: Found something incompatible with `fragment`
 (lyluatex)               (or `relative`). Setting them to false.
 (lyluatex)               on input line 26
-Module lyluatex Info: Compiling score tmp-ly/59676d5788103d5b754ac81f50788be2 wi
+Module lyluatex Info: Compiling score tmp-ly/03b01d8f45fa29172380952d1a23a961 wi
 th LilyPond executable 'lilypond'. on input line 26
-Package epstopdf Info: Source file: <tmp-ly/59676d5788103d5b754ac81f50788be2-1.
+Package epstopdf Info: Source file: <tmp-ly/03b01d8f45fa29172380952d1a23a961-1.
 eps>
-(epstopdf)                    date: 2025-03-04 21:53:12
-(epstopdf)                    size: 1352916 bytes
-(epstopdf)             Output file: <tmp-ly/59676d5788103d5b754ac81f50788be2-1-
+(epstopdf)                    date: 2026-11-26 22:57:58
+(epstopdf)                    size: 1353441 bytes
+(epstopdf)             Output file: <tmp-ly/03b01d8f45fa29172380952d1a23a961-1-
 eps-converted-to.pdf>
-(epstopdf)                    date: 2025-03-04 21:53:13
-(epstopdf)                    size: 36233 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/59676d5788103d5b754
-ac81f50788be2-1-eps-converted-to.pdf tmp-ly/59676d5788103d5b754ac81f50788be2-1.
+(epstopdf)                    date: 2026-11-26 22:57:59
+(epstopdf)                    size: 36122 bytes
+(epstopdf)             Command: <repstopdf --outfile=tmp-ly/03b01d8f45fa2917238
+0952d1a23a961-1-eps-converted-to.pdf tmp-ly/03b01d8f45fa29172380952d1a23a961-1.
 eps>
 (epstopdf)             \includegraphics on input line 4.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/59676d5788103d5b754ac81f50788be2-1-eps-converted-to.pdf, id=715, 390.45
-876pt x 111.41624pt>
-File: tmp-ly/59676d5788103d5b754ac81f50788be2-1-eps-converted-to.pdf Graphic fi
+<tmp-ly/03b01d8f45fa29172380952d1a23a961-1-eps-converted-to.pdf, id=612, 390.45
+876pt x 112.42pt>
+File: tmp-ly/03b01d8f45fa29172380952d1a23a961-1-eps-converted-to.pdf Graphic fi
 le (type pdf)
-<use tmp-ly/59676d5788103d5b754ac81f50788be2-1-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/59676d5788103d5b754ac81f50788be2-1-eps-converte
+<use tmp-ly/03b01d8f45fa29172380952d1a23a961-1-eps-converted-to.pdf>
+Package luatex.def Info: tmp-ly/03b01d8f45fa29172380952d1a23a961-1-eps-converte
 d-to.pdf  used on input line 4.
-(luatex.def)             Requested size: 390.4578pt x 111.41597pt.
-Package epstopdf Info: Source file: <tmp-ly/59676d5788103d5b754ac81f50788be2-2.
+(luatex.def)             Requested size: 390.4578pt x 112.41972pt.
+Package epstopdf Info: Source file: <tmp-ly/03b01d8f45fa29172380952d1a23a961-2.
 eps>
-(epstopdf)                    date: 2025-03-04 21:53:12
-(epstopdf)                    size: 1353819 bytes
-(epstopdf)             Output file: <tmp-ly/59676d5788103d5b754ac81f50788be2-2-
+(epstopdf)                    date: 2026-11-26 22:57:58
+(epstopdf)                    size: 1355964 bytes
+(epstopdf)             Output file: <tmp-ly/03b01d8f45fa29172380952d1a23a961-2-
 eps-converted-to.pdf>
-(epstopdf)                    date: 2025-03-04 21:53:14
-(epstopdf)                    size: 36473 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/59676d5788103d5b754
-ac81f50788be2-2-eps-converted-to.pdf tmp-ly/59676d5788103d5b754ac81f50788be2-2.
+(epstopdf)                    date: 2026-11-26 22:58:00
+(epstopdf)                    size: 36825 bytes
+(epstopdf)             Command: <repstopdf --outfile=tmp-ly/03b01d8f45fa2917238
+0952d1a23a961-2-eps-converted-to.pdf tmp-ly/03b01d8f45fa29172380952d1a23a961-2.
 eps>
 (epstopdf)             \includegraphics on input line 7.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/59676d5788103d5b754ac81f50788be2-2-eps-converted-to.pdf, id=716, 390.45
-876pt x 106.3975pt>
-File: tmp-ly/59676d5788103d5b754ac81f50788be2-2-eps-converted-to.pdf Graphic fi
+<tmp-ly/03b01d8f45fa29172380952d1a23a961-2-eps-converted-to.pdf, id=613, 390.45
+876pt x 109.40875pt>
+File: tmp-ly/03b01d8f45fa29172380952d1a23a961-2-eps-converted-to.pdf Graphic fi
 le (type pdf)
-<use tmp-ly/59676d5788103d5b754ac81f50788be2-2-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/59676d5788103d5b754ac81f50788be2-2-eps-converte
+<use tmp-ly/03b01d8f45fa29172380952d1a23a961-2-eps-converted-to.pdf>
+Package luatex.def Info: tmp-ly/03b01d8f45fa29172380952d1a23a961-2-eps-converte
 d-to.pdf  used on input line 7.
-(luatex.def)             Requested size: 390.4578pt x 106.39723pt.
-Package epstopdf Info: Source file: <tmp-ly/59676d5788103d5b754ac81f50788be2-3.
+(luatex.def)             Requested size: 390.4578pt x 109.40846pt.
+Package epstopdf Info: Source file: <tmp-ly/03b01d8f45fa29172380952d1a23a961-3.
 eps>
-(epstopdf)                    date: 2025-03-04 21:53:12
-(epstopdf)                    size: 1351958 bytes
-(epstopdf)             Output file: <tmp-ly/59676d5788103d5b754ac81f50788be2-3-
+(epstopdf)                    date: 2026-11-26 22:57:58
+(epstopdf)                    size: 1353506 bytes
+(epstopdf)             Output file: <tmp-ly/03b01d8f45fa29172380952d1a23a961-3-
 eps-converted-to.pdf>
-(epstopdf)                    date: 2025-03-04 21:53:14
-(epstopdf)                    size: 35269 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/59676d5788103d5b754
-ac81f50788be2-3-eps-converted-to.pdf tmp-ly/59676d5788103d5b754ac81f50788be2-3.
+(epstopdf)                    date: 2026-11-26 22:58:01
+(epstopdf)                    size: 35567 bytes
+(epstopdf)             Command: <repstopdf --outfile=tmp-ly/03b01d8f45fa2917238
+0952d1a23a961-3-eps-converted-to.pdf tmp-ly/03b01d8f45fa29172380952d1a23a961-3.
 eps>
 (epstopdf)             \includegraphics on input line 10.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/59676d5788103d5b754ac81f50788be2-3-eps-converted-to.pdf, id=717, 390.45
-876pt x 106.3975pt>
-File: tmp-ly/59676d5788103d5b754ac81f50788be2-3-eps-converted-to.pdf Graphic fi
+<tmp-ly/03b01d8f45fa29172380952d1a23a961-3-eps-converted-to.pdf, id=614, 390.45
+876pt x 109.40875pt>
+File: tmp-ly/03b01d8f45fa29172380952d1a23a961-3-eps-converted-to.pdf Graphic fi
 le (type pdf)
-<use tmp-ly/59676d5788103d5b754ac81f50788be2-3-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/59676d5788103d5b754ac81f50788be2-3-eps-converte
+<use tmp-ly/03b01d8f45fa29172380952d1a23a961-3-eps-converted-to.pdf>
+Package luatex.def Info: tmp-ly/03b01d8f45fa29172380952d1a23a961-3-eps-converte
 d-to.pdf  used on input line 10.
-(luatex.def)             Requested size: 390.4578pt x 106.39723pt.
-Package epstopdf Info: Source file: <tmp-ly/59676d5788103d5b754ac81f50788be2-4.
+(luatex.def)             Requested size: 390.4578pt x 109.40846pt.
+Package epstopdf Info: Source file: <tmp-ly/03b01d8f45fa29172380952d1a23a961-4.
 eps>
-(epstopdf)                    date: 2025-03-04 21:53:12
-(epstopdf)                    size: 1348942 bytes
-(epstopdf)             Output file: <tmp-ly/59676d5788103d5b754ac81f50788be2-4-
+(epstopdf)                    date: 2026-11-26 22:57:58
+(epstopdf)                    size: 1348939 bytes
+(epstopdf)             Output file: <tmp-ly/03b01d8f45fa29172380952d1a23a961-4-
 eps-converted-to.pdf>
-(epstopdf)                    date: 2025-03-04 21:53:15
-(epstopdf)                    size: 34747 bytes
-(epstopdf)             Command: <repstopdf --outfile=tmp-ly/59676d5788103d5b754
-ac81f50788be2-4-eps-converted-to.pdf tmp-ly/59676d5788103d5b754ac81f50788be2-4.
+(epstopdf)                    date: 2026-11-26 22:58:01
+(epstopdf)                    size: 34780 bytes
+(epstopdf)             Command: <repstopdf --outfile=tmp-ly/03b01d8f45fa2917238
+0952d1a23a961-4-eps-converted-to.pdf tmp-ly/03b01d8f45fa29172380952d1a23a961-4.
 eps>
 (epstopdf)             \includegraphics on input line 13.
 Package epstopdf Info: Output file is already uptodate.
-<tmp-ly/59676d5788103d5b754ac81f50788be2-4-eps-converted-to.pdf, id=718, 131.49
-126pt x 110.4125pt>
-File: tmp-ly/59676d5788103d5b754ac81f50788be2-4-eps-converted-to.pdf Graphic fi
+<tmp-ly/03b01d8f45fa29172380952d1a23a961-4-eps-converted-to.pdf, id=615, 132.49
+5pt x 109.40875pt>
+File: tmp-ly/03b01d8f45fa29172380952d1a23a961-4-eps-converted-to.pdf Graphic fi
 le (type pdf)
-<use tmp-ly/59676d5788103d5b754ac81f50788be2-4-eps-converted-to.pdf>
-Package luatex.def Info: tmp-ly/59676d5788103d5b754ac81f50788be2-4-eps-converte
+<use tmp-ly/03b01d8f45fa29172380952d1a23a961-4-eps-converted-to.pdf>
+Package luatex.def Info: tmp-ly/03b01d8f45fa29172380952d1a23a961-4-eps-converte
 d-to.pdf  used on input line 13.
-(luatex.def)             Requested size: 131.49092pt x 110.41222pt.
+(luatex.def)             Requested size: 132.49466pt x 109.40846pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[52<./tmp-ly/59676d5788103d5b754ac81f50788be2-1-eps-converted-to.pdf><./tmp-ly/5
-9676d5788103d5b754ac81f50788be2-2-eps-converted-to.pdf><./tmp-ly/59676d5788103d5
-b754ac81f50788be2-3-eps-converted-to.pdf><./tmp-ly/59676d5788103d5b754ac81f50788
-be2-4-eps-converted-to.pdf>]
+[52<./tmp-ly/03b01d8f45fa29172380952d1a23a961-1-eps-converted-to.pdf><./tmp-ly/0
+3b01d8f45fa29172380952d1a23a961-2-eps-converted-to.pdf><./tmp-ly/03b01d8f45fa291
+72380952d1a23a961-3-eps-converted-to.pdf><./tmp-ly/03b01d8f45fa29172380952d1a23a
+961-4-eps-converted-to.pdf>]
 Module lyluatex Warning: Found something incompatible with `fragment`
 (lyluatex)               (or `relative`). Setting them to false.
 (lyluatex)               on input line 29
@@ -3294,23 +3003,23 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 )
 
 Here is how much of LuaTeX's memory you used:
- 17987 strings out of 475512
+ 17674 strings out of 475512
  100000,1144653 words of node,token memory allocated
  1395 words of node memory still in use:
    4 hlist, 2 vlist, 1 rule, 1 local_par, 4 glue, 4 kern, 1 penalty, 3 glyph, 8 
 attribute, 230 glue_spec, 8 attribute_list, 2 write nodes
-   avail lists: 2:650,3:202,4:146,5:470,6:96,7:4816,8:3,9:333,10:14,11:215
- 40331 multiletter control sequences out of 65536+600000
+   avail lists: 2:650,3:202,4:146,5:511,6:96,7:4816,8:3,9:333,10:14,11:215
+ 40051 multiletter control sequences out of 65536+600000
  55 fonts using 13293599 bytes
  85i,12n,92p,2044b,871s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2024/texmf-dist/fonts/opentype/public/ebgaramond/EBGaramond-
 SemiBoldItalic.otf></home/josh/.local/share/fonts/EBGaramond-SemiBold.ttf></home
 /josh/.local/share/fonts/1EBGaramond-Italic-VariableFont_wght.ttf></usr/local/te
 xlive/2024/texmf-dist/fonts/opentype/public/ebgaramond/EBGaramond-Regular.otf>
-Output written on main.pdf (57 pages, 1862202 bytes).
+Output written on main.pdf (57 pages, 1412765 bytes).
 
-PDF statistics: 797 PDF objects out of 1000 (max. 8388607)
- 524 compressed objects within 6 object streams
+PDF statistics: 694 PDF objects out of 1000 (max. 8388607)
+ 458 compressed objects within 5 object streams
  0 named destinations out of 1000 (max. 131072)
  1 words of extra memory for PDF output out of 10000 (max. 100000000)
 
